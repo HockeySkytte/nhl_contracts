@@ -604,10 +604,13 @@ def load_injuries(cur) -> int:
 
     cur.execute("TRUNCATE TABLE public.injuries RESTART IDENTITY;")
 
-    rows = []
+    # Deduplicate by player_id defensively (keeping latest updated_at_utc)
+    seen_pid: dict[int, tuple] = {}
+    null_pid_rows: list[tuple] = []
     for r in injuries:
-        rows.append((
-            int(r["player_id"]) if r.get("player_id") else None,
+        pid = int(r["player_id"]) if r.get("player_id") else None
+        row = (
+            pid,
             r["player_name"],
             r["team"],
             r.get("team_name") or None,
@@ -626,7 +629,15 @@ def load_injuries(cur) -> int:
             parse_date(r.get("nhl_article_date")),
             r.get("espn_player_url") or None,
             snap_ts,
-        ))
+        )
+        if pid is None:
+            null_pid_rows.append(row)
+        else:
+            prev = seen_pid.get(pid)
+            if prev is None or (row[11] or "") > (prev[11] or ""):
+                seen_pid[pid] = row
+
+    rows = list(seen_pid.values()) + null_pid_rows
 
     execute_values(
         cur,
@@ -638,6 +649,25 @@ def load_injuries(cur) -> int:
             source_url, nhl_article_url, nhl_article_date, espn_player_url,
             snapshot_at_utc
         ) VALUES %s
+        ON CONFLICT (player_id) DO UPDATE SET
+            player_name = EXCLUDED.player_name,
+            team = EXCLUDED.team,
+            team_name = EXCLUDED.team_name,
+            position = EXCLUDED.position,
+            aav_usd = EXCLUDED.aav_usd,
+            injury_status = EXCLUDED.injury_status,
+            injury_type = EXCLUDED.injury_type,
+            injury_detail = EXCLUDED.injury_detail,
+            injury_side = EXCLUDED.injury_side,
+            estimated_return_date = EXCLUDED.estimated_return_date,
+            updated_at_utc = EXCLUDED.updated_at_utc,
+            short_comment = EXCLUDED.short_comment,
+            long_comment = EXCLUDED.long_comment,
+            source_url = EXCLUDED.source_url,
+            nhl_article_url = EXCLUDED.nhl_article_url,
+            nhl_article_date = EXCLUDED.nhl_article_date,
+            espn_player_url = EXCLUDED.espn_player_url,
+            snapshot_at_utc = EXCLUDED.snapshot_at_utc
         """,
         rows,
         page_size=200,

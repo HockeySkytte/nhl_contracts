@@ -630,7 +630,7 @@ def check_and_update_injuries(season_yr: int, dry_run: bool = False) -> dict:
 
             details = inj.get("details") or {}
             status = inj.get("status") or ""
-            matched = fi.match_player(espn_name, team_code, by_team_name, by_name)
+            matched = fi.match_player(espn_name, team_code, by_team_name, by_name, pos=pos)
             pid = matched["player_id"] if matched else None
             aav = matched["aav_usd"] if matched else None
             if not pos and matched:
@@ -673,6 +673,7 @@ def check_and_update_injuries(season_yr: int, dry_run: bool = False) -> dict:
                 "nhl_article_date": nhl_art["date"] if nhl_art else None,
             })
 
+    records = fi.dedupe_injury_records(records)
     records.sort(key=lambda x: (x["team"], x["injury_status"], x["player_name"]))
 
     # Diff against existing current_injuries.json
@@ -684,13 +685,13 @@ def check_and_update_injuries(season_yr: int, dry_run: bool = False) -> dict:
     new_sigs = {_injury_sig(r) for r in records}
     changed = old_sigs != new_sigs
 
-    old_keys = {(r.get("team"), r.get("player_name")): r for r in old_records}
-    new_keys = {(r.get("team"), r.get("player_name")): r for r in records}
-    added = sorted(set(new_keys) - set(old_keys))
-    removed = sorted(set(old_keys) - set(new_keys))
+    old_keys = {(r.get("team"), r.get("player_id") or r.get("player_name")): r for r in old_records}
+    new_keys = {(r.get("team"), r.get("player_id") or r.get("player_name")): r for r in records}
+    added = sorted(set(new_keys) - set(old_keys), key=lambda k: (k[0] or "", str(k[1])))
+    removed = sorted(set(old_keys) - set(new_keys), key=lambda k: (k[0] or "", str(k[1])))
     status_changed = sorted(
-        k for k in (set(old_keys) & set(new_keys))
-        if _injury_sig(old_keys[k]) != _injury_sig(new_keys[k])
+        (k for k in (set(old_keys) & set(new_keys)) if _injury_sig(old_keys[k]) != _injury_sig(new_keys[k])),
+        key=lambda k: (k[0] or "", str(k[1])),
     )
 
     summary = {
@@ -699,9 +700,9 @@ def check_and_update_injuries(season_yr: int, dry_run: bool = False) -> dict:
         "added": len(added),
         "removed": len(removed),
         "updated": len(status_changed),
-        "added_list": [f"{tm} {nm} ({new_keys[(tm, nm)]['injury_status']})" for tm, nm in added[:15]],
-        "removed_list": [f"{tm} {nm}" for tm, nm in removed[:15]],
-        "updated_list": [f"{tm} {nm} ({new_keys[(tm, nm)]['injury_status']})" for tm, nm in status_changed[:15]],
+        "added_list": [f"{new_keys[k]['team']} {new_keys[k]['player_name']} ({new_keys[k]['injury_status']})" for k in added[:15]],
+        "removed_list": [f"{old_keys[k]['team']} {old_keys[k]['player_name']}" for k in removed[:15]],
+        "updated_list": [f"{new_keys[k]['team']} {new_keys[k]['player_name']} ({new_keys[k]['injury_status']})" for k in status_changed[:15]],
     }
 
     if not changed:

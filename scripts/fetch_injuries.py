@@ -92,9 +92,15 @@ def assert_no_cap_site(url: str | None) -> None:
             raise RuntimeError(f"Forbidden cap-site URL detected: {url}")
 
 
-def build_player_lookup() -> tuple[dict[tuple[str, str], dict], dict[str, list[dict]]]:
-    by_team_name: dict[tuple[str, str], dict] = {}
+def build_player_lookup() -> tuple[dict[tuple[str, str], list[dict]], dict[str, list[dict]]]:
+    by_team_name: dict[tuple[str, str], list[dict]] = defaultdict(list)
     by_name: dict[str, list[dict]] = defaultdict(list)
+
+    def _add(tm: str | None, nk: str, rec: dict) -> None:
+        if tm and not any(x["player_id"] == rec["player_id"] for x in by_team_name[(tm, nk)]):
+            by_team_name[(tm, nk)].append(rec)
+        if not any(x["player_id"] == rec["player_id"] for x in by_name[nk]):
+            by_name[nk].append(rec)
 
     # 1. Active 2026-27 32-team contracts (highest priority)
     if ACTIVE_2026_PATH.exists():
@@ -108,8 +114,7 @@ def build_player_lookup() -> tuple[dict[tuple[str, str], dict], dict[str, list[d
                 "position": c.get("position"),
                 "aav_usd": c.get("aav_usd"),
             }
-            by_team_name[(c["current_team"], nk)] = rec
-            by_name[nk].append(rec)
+            _add(c["current_team"], nk, rec)
 
     # 2. Full NHLPA compensation history (catches IR/LTIR/non-roster players not on active 23-man roster!)
     if NHLPA_HIST_PATH.exists():
@@ -125,10 +130,7 @@ def build_player_lookup() -> tuple[dict[tuple[str, str], dict], dict[str, list[d
                 "position": p.get("position"),
                 "aav_usd": cur.get("aav_usd"),
             }
-            if tm and (tm, nk) not in by_team_name:
-                by_team_name[(tm, nk)] = rec
-            if not any(x["player_id"] == rec["player_id"] for x in by_name[nk]):
-                by_name[nk].append(rec)
+            _add(tm, nk, rec)
 
     return by_team_name, by_name
 
@@ -155,43 +157,104 @@ def fetch_recent_nhl_injury_articles() -> dict[int, dict]:
     return by_pid
 
 
+def _norm_pos(pos: str | None) -> str:
+    p = (pos or "").strip().upper()
+    if p in ("LW", "L"):
+        return "L"
+    if p in ("RW", "R"):
+        return "R"
+    return p
+
+
+def _pos_group(pos: str | None) -> str:
+    p = _norm_pos(pos)
+    if p in ("C", "L", "R", "F", "W"):
+        return "F"
+    if p == "D":
+        return "D"
+    if p == "G":
+        return "G"
+    return ""
+
+
+def _pick_best_candidate(cands: list[dict], team_code: str | None, pos: str | None) -> dict | None:
+    if not cands:
+        return None
+    if len(cands) == 1:
+        return cands[0]
+
+    np = _norm_pos(pos)
+    pg = _pos_group(pos)
+
+    def _score(c: dict) -> tuple[int, int, int, int]:
+        same_tm = 1 if (team_code and c.get("team") == team_code) else 0
+        exact_pos = 1 if (np and _norm_pos(c.get("position")) == np) else 0
+        same_grp = 1 if (pg and _pos_group(c.get("position")) == pg) else 0
+        has_aav = 1 if c.get("aav_usd") is not None else 0
+        return (same_tm, exact_pos, same_grp, has_aav)
+
+    ranked = sorted(cands, key=_score, reverse=True)
+    return ranked[0]
+
+
 def match_player(
     espn_name: str,
     team_code: str | None,
-    by_team_name: dict[tuple[str, str], dict],
+    by_team_name: dict[tuple[str, str], list[dict]],
     by_name: dict[str, list[dict]],
+    pos: str | None = None,
 ) -> dict | None:
     nk = norm_name(espn_name)
     candidates_keys = [nk]
     if nk in NAME_ALIASES:
         candidates_keys.append(NAME_ALIASES[nk])
+    # Strip single-letter middle initial (e.g. "Elias N. Pettersson" -> "elias pettersson")
+    parts = nk.split()
+    if len(parts) == 3 and len(parts[1]) == 1:
+        no_mid = f"{parts[0]} {parts[2]}"
+        if no_mid not in candidates_keys:
+            candidates_keys.append(no_mid)
 
     for k in candidates_keys:
         if team_code and (team_code, k) in by_team_name:
-            return by_team_name[(team_code, k)]
+            return _pick_best_candidate(by_team_name[(team_code, k)], team_code, pos)
     for k in candidates_keys:
         cands = by_name.get(k) or []
-        if len(cands) == 1:
-            return cands[0]
-        if cands and team_code:
-            tm_c = [c for c in cands if c.get("team") == team_code]
-            if tm_c:
-                return tm_c[0]
-            # Prefer one with active 2026-27 aav
-            act_c = [c for c in cands if c.get("aav_usd") is not None]
-            if len(act_c) == 1:
-                return act_c[0]
+        if cands:
+            return _pick_best_candidate(cands, team_code, pos)
     # Last-name + first-initial fallback within same team (handles nicknames like "Mitch" vs "Mitchell")
     if team_code and " " in nk:
-        parts = nk.split()
         first_init, last = parts[0][0], parts[-1]
         same_tm = [
-            rec for (tm, k), rec in by_team_name.items()
+            rec
+            for (tm, k), recs in by_team_name.items()
             if tm == team_code and k.split()[-1] == last and k.split()[0].startswith(first_init)
+            for rec in recs
         ]
-        if len(same_tm) == 1:
-            return same_tm[0]
+        if same_tm:
+            return _pick_best_candidate(same_tm, team_code, pos)
     return None
+
+
+def dedupe_injury_records(records: list[dict]) -> list[dict]:
+    """Ensure at most one row per canonical player_id (keeps the most recently updated entry)."""
+    by_pid: dict[int, dict] = {}
+    no_pid: list[dict] = []
+
+    def _rank(r: dict) -> tuple[str, int, int]:
+        st = (r.get("injury_status") or "").lower()
+        sev = 2 if ("reserve" in st or "ir" in st or "out" in st) else 1
+        return (r.get("updated_at_utc") or "", sev, len(r.get("short_comment") or ""))
+
+    for r in records:
+        pid = r.get("player_id")
+        if pid is None:
+            no_pid.append(r)
+            continue
+        prev = by_pid.get(pid)
+        if prev is None or _rank(r) > _rank(prev):
+            by_pid[pid] = r
+    return list(by_pid.values()) + no_pid
 
 
 def main() -> None:
@@ -229,7 +292,7 @@ def main() -> None:
             short_comment = (inj.get("shortComment") or "").strip()
             long_comment = (inj.get("longComment") or "").strip()
 
-            matched = match_player(espn_name, team_code, by_team_name, by_name)
+            matched = match_player(espn_name, team_code, by_team_name, by_name, pos=pos)
             pid = matched["player_id"] if matched else None
             aav = matched["aav_usd"] if matched else None
             if not pos and matched:
@@ -275,6 +338,7 @@ def main() -> None:
                 "nhl_article_date": nhl_art["date"] if nhl_art else None,
             })
 
+    records = dedupe_injury_records(records)
     records.sort(key=lambda x: (x["team"], x["injury_status"], x["player_name"]))
 
     # Write CSV
