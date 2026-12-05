@@ -1,6 +1,6 @@
 {
   "source": "NHLPA Official Compensation by Team (https://www.nhlpa.com/compensation-by-team)",
-  "generated_at_utc": "2026-11-26T22:49:23Z",
+  "generated_at_utc": "2026-12-05T19:02:05Z",
   "seasons": {
     "2010-11": 1465,
     "2011-12": 1520,
@@ -18,9 +18,9 @@
     "2023-24": 1553,
     "2024-25": 1537,
     "2025-26": 1488,
-    "2026-27": 1405
+    "2026-27": 1415
   },
-  "total_unique_players": 4691,
+  "total_unique_players": 4700,
   "players": {
     "8474034": {
       "nhl_id": 8474034,
@@ -126786,9 +126786,9 @@
       "name": "Luke Glendening",
       "position": "C",
       "slug": "luke-glendening",
-      "current_team_tricode": "NYR",
-      "current_team_slug": "new-york-rangers",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/new-york-rangers",
+      "current_team_tricode": "CHI",
+      "current_team_slug": "chicago-blackhawks",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/chicago-blackhawks",
       "nhlpa_player_url": "https://www.nhlpa.com/player/541/luke-glendening",
       "yearly_compensation": {
         "2013-14": {
@@ -126896,7 +126896,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "NYR",
+          "team": "CHI",
           "aav_usd": 850000,
           "total_salary_usd": 850000,
           "base_salary_usd": 850000,
@@ -126906,7 +126906,7 @@
       },
       "inferred_contract_start_season": "2026-27",
       "current_2026_27": {
-        "team": "NYR",
+        "team": "CHI",
         "aav_usd": 850000,
         "total_salary_usd": 850000,
         "base_salary_usd": 850000,
@@ -140162,9 +140162,9 @@
       "name": "Spencer Martin",
       "position": "G",
       "slug": "spencer-martin",
-      "current_team_tricode": "NYR",
-      "current_team_slug": "new-york-rangers",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/new-york-rangers",
+      "current_team_tricode": "CHI",
+      "current_team_slug": "chicago-blackhawks",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/chicago-blackhawks",
       "nhlpa_player_url": "https://www.nhlpa.com/player/3902/spencer-martin",
       "yearly_compensation": {
         "2014-15": {
@@ -140264,7 +140264,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "NYR",
+          "team": "CHI",
           "aav_usd": 812500,
           "total_salary_usd": 850000,
           "base_salary_usd": 850000,
@@ -140274,7 +140274,7 @@
       },
       "inferred_contract_start_season": "2025-26",
       "current_2026_27": {
-        "team": "NYR",
+        "team": "CHI",
         "aav_usd": 812500,
         "total_salary_usd": 850000,
         "base_salary_usd": 850000,
@@ -157728,9 +157728,9 @@
       "name": "Dylan Larkin",
       "position": "C",
       "slug": "dylan-larkin",
-      "current_team_tricode": "DET",
-      "current_team_slug": "detroit-red-wings",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/detroit-red-wings",
+      "current_team_tricode": "MTL",
+      "current_team_slug": "montr-al-canadiens",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/montr-al-canadiens",
       "nhlpa_player_url": "https://www.nhlpa.com/player/136/dylan-larkin",
       "yearly_compensation": {
         "2015-16": {
@@ -157822,7 +157822,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "DET",
+          "team": "MTL",
           "aav_usd": 8700000,
           "total_salary_usd": 8000000,
           "base_salary_usd": 8000000,
@@ -157832,7 +157832,7 @@
       },
       "inferred_contract_start_season": "2023-24",
       "current_2026_27": {
-        "team": "DET",
+        "team": "MTL",
         "aav_usd": 8700000,
         "total_salary_usd": 8000000,
         "base_salary_usd": 8000000,
@@ -159610,9 +159610,9 @@
       "name": "Mike Reilly",
       "position": "D",
       "slug": "mike-reilly",
-      "current_team_tricode": "CAR",
-      "current_team_slug": "carolina-hurricanes",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/carolina-hurricanes",
+      "current_team_tricode": "COL",
+      "current_team_slug": "colorado-avalanche",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/colorado-avalanche",
       "nhlpa_player_url": "https://www.nhlpa.com/player/358/mike-reilly",
       "yearly_compensation": {
         "2015-16": {
@@ -159704,7 +159704,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "CAR",
+          "team": "COL",
           "aav_usd": 850000,
           "total_salary_usd": 850000,
           "base_salary_usd": 850000,
@@ -159714,7 +159714,7 @@
       },
       "inferred_contract_start_season": "2026-27",
       "current_2026_27": {
-        "team": "CAR",
+        "team": "COL",
         "aav_usd": 850000,
         "total_salary_usd": 850000,
         "base_salary_usd": 850000,
@@ -174811,9 +174811,9 @@
       "name": "Sam Montembeault",
       "position": "G",
       "slug": "sam-montembeault",
-      "current_team_tricode": "MTL",
-      "current_team_slug": "montr-al-canadiens",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/montr-al-canadiens",
+      "current_team_tricode": "DET",
+      "current_team_slug": "detroit-red-wings",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/detroit-red-wings",
       "nhlpa_player_url": "https://www.nhlpa.com/player/15/sam-montembeault",
       "yearly_compensation": {
         "2016-17": {
@@ -174897,7 +174897,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "MTL",
+          "team": "DET",
           "aav_usd": 3150000,
           "total_salary_usd": 2450000,
           "base_salary_usd": 2450000,
@@ -174907,7 +174907,7 @@
       },
       "inferred_contract_start_season": "2024-25",
       "current_2026_27": {
-        "team": "MTL",
+        "team": "DET",
         "aav_usd": 3150000,
         "total_salary_usd": 2450000,
         "base_salary_usd": 2450000,
@@ -214937,9 +214937,9 @@
       "name": "Kirby Dach",
       "position": "C",
       "slug": "kirby-dach",
-      "current_team_tricode": "MTL",
-      "current_team_slug": "montr-al-canadiens",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/montr-al-canadiens",
+      "current_team_tricode": "DET",
+      "current_team_slug": "detroit-red-wings",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/detroit-red-wings",
       "nhlpa_player_url": "https://www.nhlpa.com/player/5/kirby-dach",
       "yearly_compensation": {
         "2019-20": {
@@ -214999,7 +214999,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "MTL",
+          "team": "DET",
           "aav_usd": 3600000,
           "total_salary_usd": 3600000,
           "base_salary_usd": 3600000,
@@ -215009,7 +215009,7 @@
       },
       "inferred_contract_start_season": "2026-27",
       "current_2026_27": {
-        "team": "MTL",
+        "team": "DET",
         "aav_usd": 3600000,
         "total_salary_usd": 3600000,
         "base_salary_usd": 3600000,
@@ -219365,9 +219365,9 @@
       "name": "Jeremy Davies",
       "position": "D",
       "slug": "jeremy-davies",
-      "current_team_tricode": "VGK",
-      "current_team_slug": "vegas-golden-knights",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/vegas-golden-knights",
+      "current_team_tricode": "MIN",
+      "current_team_slug": "minnesota-wild",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/minnesota-wild",
       "nhlpa_player_url": "https://www.nhlpa.com/player/4903/jeremy-davies",
       "yearly_compensation": {
         "2019-20": {
@@ -219427,7 +219427,7 @@
           "minor_league_salary_usd": 425000
         },
         "2026-27": {
-          "team": "VGK",
+          "team": "MIN",
           "aav_usd": 1150000,
           "total_salary_usd": 1150000,
           "base_salary_usd": 1150000,
@@ -219437,7 +219437,7 @@
       },
       "inferred_contract_start_season": "2025-26",
       "current_2026_27": {
-        "team": "VGK",
+        "team": "MIN",
         "aav_usd": 1150000,
         "total_salary_usd": 1150000,
         "base_salary_usd": 1150000,
@@ -236992,9 +236992,9 @@
       "name": "Arvid Soderblom",
       "position": "G",
       "slug": "arvid-soderblom",
-      "current_team_tricode": "CHI",
-      "current_team_slug": "chicago-blackhawks",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/chicago-blackhawks",
+      "current_team_tricode": "NYR",
+      "current_team_slug": "new-york-rangers",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/new-york-rangers",
       "nhlpa_player_url": "https://www.nhlpa.com/player/122/arvid-soderblom",
       "yearly_compensation": {
         "2021-22": {
@@ -237038,7 +237038,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "CHI",
+          "team": "NYR",
           "aav_usd": 2750000,
           "total_salary_usd": 2500000,
           "base_salary_usd": 2500000,
@@ -237048,7 +237048,7 @@
       },
       "inferred_contract_start_season": "2025-26",
       "current_2026_27": {
-        "team": "CHI",
+        "team": "NYR",
         "aav_usd": 2750000,
         "total_salary_usd": 2500000,
         "base_salary_usd": 2500000,
@@ -242465,9 +242465,9 @@
       "name": "Cole Reinhardt",
       "position": "L",
       "slug": "cole-reinhardt",
-      "current_team_tricode": "FLA",
-      "current_team_slug": "florida-panthers",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/florida-panthers",
+      "current_team_tricode": "VAN",
+      "current_team_slug": "vancouver-canucks",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/vancouver-canucks",
       "nhlpa_player_url": "https://www.nhlpa.com/player/527/cole-reinhardt",
       "yearly_compensation": {
         "2021-22": {
@@ -242511,7 +242511,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "FLA",
+          "team": "VAN",
           "aav_usd": 812500,
           "total_salary_usd": 850000,
           "base_salary_usd": 850000,
@@ -242521,7 +242521,7 @@
       },
       "inferred_contract_start_season": "2025-26",
       "current_2026_27": {
-        "team": "FLA",
+        "team": "VAN",
         "aav_usd": 812500,
         "total_salary_usd": 850000,
         "base_salary_usd": 850000,
@@ -249853,9 +249853,9 @@
       "name": "R\u00e9mi Poirier",
       "position": null,
       "slug": "rmi-poirier",
-      "current_team_tricode": "DAL",
-      "current_team_slug": "dallas-stars",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/dallas-stars",
+      "current_team_tricode": "WSH",
+      "current_team_slug": "washington-capitals",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/washington-capitals",
       "nhlpa_player_url": "https://www.nhlpa.com/player/5381/rmi-poirier",
       "yearly_compensation": {
         "2022-23": {
@@ -249891,7 +249891,7 @@
           "minor_league_salary_usd": 100000
         },
         "2026-27": {
-          "team": "DAL",
+          "team": "WSH",
           "aav_usd": 812500,
           "total_salary_usd": 850000,
           "base_salary_usd": 850000,
@@ -249901,7 +249901,7 @@
       },
       "inferred_contract_start_season": "2025-26",
       "current_2026_27": {
-        "team": "DAL",
+        "team": "WSH",
         "aav_usd": 812500,
         "total_salary_usd": 850000,
         "base_salary_usd": 850000,
@@ -249963,9 +249963,9 @@
       "name": "Simon Edvinsson",
       "position": "D",
       "slug": "simon-edvinsson",
-      "current_team_tricode": null,
-      "current_team_slug": null,
-      "nhlpa_compensation_url": null,
+      "current_team_tricode": "DET",
+      "current_team_slug": "detroit-red-wings",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/detroit-red-wings",
       "nhlpa_player_url": "https://www.nhlpa.com/player/130/simon-edvinsson",
       "yearly_compensation": {
         "2022-23": {
@@ -249999,8 +249999,28 @@
           "base_salary_usd": 832500,
           "signing_bonus_usd": 0,
           "minor_league_salary_usd": 80000
+        },
+        "2026-27": {
+          "team": "DET",
+          "aav_usd": 9500000,
+          "total_salary_usd": 10500000,
+          "base_salary_usd": 1000000,
+          "signing_bonus_usd": 9500000,
+          "minor_league_salary_usd": 0
         }
-      }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "DET",
+        "aav_usd": 9500000,
+        "total_salary_usd": 10500000,
+        "base_salary_usd": 1000000,
+        "signing_bonus_usd": 9500000,
+        "minor_league_salary_usd": 0,
+        "two_way": false
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 10500000
     },
     "8483464": {
       "nhl_id": 8483464,
@@ -256983,9 +257003,9 @@
       "name": "Clay Stevenson",
       "position": "G",
       "slug": "clay-stevenson",
-      "current_team_tricode": "WPG",
-      "current_team_slug": "winnipeg-jets",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/winnipeg-jets",
+      "current_team_tricode": "WSH",
+      "current_team_slug": "washington-capitals",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/washington-capitals",
       "nhlpa_player_url": "https://www.nhlpa.com/player/5465/clay-stevenson",
       "yearly_compensation": {
         "2022-23": {
@@ -257021,7 +257041,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "WPG",
+          "team": "WSH",
           "aav_usd": 800000,
           "total_salary_usd": 850000,
           "base_salary_usd": 850000,
@@ -257031,7 +257051,7 @@
       },
       "inferred_contract_start_season": "2024-25",
       "current_2026_27": {
-        "team": "WPG",
+        "team": "WSH",
         "aav_usd": 800000,
         "total_salary_usd": 850000,
         "base_salary_usd": 850000,
@@ -265249,9 +265269,9 @@
       "name": "Max Sasson",
       "position": "C",
       "slug": "max-sasson",
-      "current_team_tricode": "VAN",
-      "current_team_slug": "vancouver-canucks",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/vancouver-canucks",
+      "current_team_tricode": "NYR",
+      "current_team_slug": "new-york-rangers",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/new-york-rangers",
       "nhlpa_player_url": "https://www.nhlpa.com/player/308/max-sasson",
       "yearly_compensation": {
         "2023-24": {
@@ -265279,7 +265299,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "VAN",
+          "team": "NYR",
           "aav_usd": 1000000,
           "total_salary_usd": 1000000,
           "base_salary_usd": 1000000,
@@ -265289,7 +265309,7 @@
       },
       "inferred_contract_start_season": "2026-27",
       "current_2026_27": {
-        "team": "VAN",
+        "team": "NYR",
         "aav_usd": 1000000,
         "total_salary_usd": 1000000,
         "base_salary_usd": 1000000,
@@ -270713,9 +270733,9 @@
       "name": "Austin Roest",
       "position": null,
       "slug": "austin-roest",
-      "current_team_tricode": "NSH",
-      "current_team_slug": "nashville-predators",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/nashville-predators",
+      "current_team_tricode": "EDM",
+      "current_team_slug": "edmonton-oilers",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/edmonton-oilers",
       "nhlpa_player_url": "https://www.nhlpa.com/player/5608/austin-roest",
       "yearly_compensation": {
         "2024-25": {
@@ -270735,7 +270755,7 @@
           "minor_league_salary_usd": 70000
         },
         "2026-27": {
-          "team": "NSH",
+          "team": "EDM",
           "aav_usd": 870000,
           "total_salary_usd": 920000,
           "base_salary_usd": 850000,
@@ -270745,7 +270765,7 @@
       },
       "inferred_contract_start_season": "2024-25",
       "current_2026_27": {
-        "team": "NSH",
+        "team": "EDM",
         "aav_usd": 870000,
         "total_salary_usd": 920000,
         "base_salary_usd": 850000,
@@ -283560,6 +283580,303 @@
       },
       "observed_contract_years": 1,
       "observed_mean_salary_usd": 1025000
+    },
+    "8485554": {
+      "nhl_id": 8485554,
+      "nhlpa_player_id": 17619,
+      "name": "Dillon Boucher",
+      "position": "L",
+      "slug": "dillon-boucher",
+      "current_team_tricode": "CHI",
+      "current_team_slug": "chicago-blackhawks",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/chicago-blackhawks",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/17619/dillon-boucher",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "CHI",
+          "aav_usd": 850000,
+          "total_salary_usd": 850000,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 0,
+          "minor_league_salary_usd": 95000
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "CHI",
+        "aav_usd": 850000,
+        "total_salary_usd": 850000,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 0,
+        "minor_league_salary_usd": 95000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 850000
+    },
+    "8484497": {
+      "nhl_id": 8484497,
+      "nhlpa_player_id": 5623,
+      "name": "Maros Jedlicka",
+      "position": null,
+      "slug": "maros-jedlicka",
+      "current_team_tricode": "COL",
+      "current_team_slug": "colorado-avalanche",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/colorado-avalanche",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/5623/maros-jedlicka",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "COL",
+          "aav_usd": 885000,
+          "total_salary_usd": 850000,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 0,
+          "minor_league_salary_usd": 87500
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "COL",
+        "aav_usd": 885000,
+        "total_salary_usd": 850000,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 0,
+        "minor_league_salary_usd": 87500,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 850000
+    },
+    "8485468": {
+      "nhl_id": 8485468,
+      "nhlpa_player_id": 17351,
+      "name": "Trey Taylor",
+      "position": "D",
+      "slug": "trey-taylor",
+      "current_team_tricode": "DAL",
+      "current_team_slug": "dallas-stars",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/dallas-stars",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/17351/trey-taylor",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "DAL",
+          "aav_usd": 975000,
+          "total_salary_usd": 975000,
+          "base_salary_usd": 877500,
+          "signing_bonus_usd": 97500,
+          "minor_league_salary_usd": 85000
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "DAL",
+        "aav_usd": 975000,
+        "total_salary_usd": 975000,
+        "base_salary_usd": 877500,
+        "signing_bonus_usd": 97500,
+        "minor_league_salary_usd": 85000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 975000
+    },
+    "8486130": {
+      "nhl_id": 8486130,
+      "nhlpa_player_id": 17624,
+      "name": "Dylan Hryckowian",
+      "position": "R",
+      "slug": "dylan-hryckowian",
+      "current_team_tricode": "DAL",
+      "current_team_slug": "dallas-stars",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/dallas-stars",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/17624/dylan-hryckowian",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "DAL",
+          "aav_usd": 1013750,
+          "total_salary_usd": 952500,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 102500,
+          "minor_league_salary_usd": 85000
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "DAL",
+        "aav_usd": 1013750,
+        "total_salary_usd": 952500,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 102500,
+        "minor_league_salary_usd": 85000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 952500
+    },
+    "8485545": {
+      "nhl_id": 8485545,
+      "nhlpa_player_id": 17383,
+      "name": "Michal Postava",
+      "position": null,
+      "slug": "michal-postava",
+      "current_team_tricode": "DET",
+      "current_team_slug": "detroit-red-wings",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/detroit-red-wings",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/17383/michal-postava",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "DET",
+          "aav_usd": 975000,
+          "total_salary_usd": 975000,
+          "base_salary_usd": 877500,
+          "signing_bonus_usd": 97500,
+          "minor_league_salary_usd": 85000
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "DET",
+        "aav_usd": 975000,
+        "total_salary_usd": 975000,
+        "base_salary_usd": 877500,
+        "signing_bonus_usd": 97500,
+        "minor_league_salary_usd": 85000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 975000
+    },
+    "8484900": {
+      "nhl_id": 8484900,
+      "nhlpa_player_id": 5850,
+      "name": "Cooper Black",
+      "position": null,
+      "slug": "cooper-black",
+      "current_team_tricode": "FLA",
+      "current_team_slug": "florida-panthers",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/florida-panthers",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/5850/cooper-black",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "FLA",
+          "aav_usd": 875000,
+          "total_salary_usd": 850000,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 0,
+          "minor_league_salary_usd": 250000
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "FLA",
+        "aav_usd": 875000,
+        "total_salary_usd": 850000,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 0,
+        "minor_league_salary_usd": 250000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 850000
+    },
+    "8486189": {
+      "nhl_id": 8486189,
+      "nhlpa_player_id": 17640,
+      "name": "Vitali Pinchuk",
+      "position": "C",
+      "slug": "vitali-pinchuk",
+      "current_team_tricode": "NSH",
+      "current_team_slug": "nashville-predators",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/nashville-predators",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/17640/vitali-pinchuk",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "NSH",
+          "aav_usd": 1025000,
+          "total_salary_usd": 1025000,
+          "base_salary_usd": 922500,
+          "signing_bonus_usd": 102500,
+          "minor_league_salary_usd": 85000
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "NSH",
+        "aav_usd": 1025000,
+        "total_salary_usd": 1025000,
+        "base_salary_usd": 922500,
+        "signing_bonus_usd": 102500,
+        "minor_league_salary_usd": 85000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 1025000
+    },
+    "8483494": {
+      "nhl_id": 8483494,
+      "nhlpa_player_id": 5603,
+      "name": "Ty Nelson",
+      "position": null,
+      "slug": "ty-nelson",
+      "current_team_tricode": "SEA",
+      "current_team_slug": "seattle-kraken",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/seattle-kraken",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/5603/ty-nelson",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "SEA",
+          "aav_usd": 863125,
+          "total_salary_usd": 850000,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 0,
+          "minor_league_salary_usd": 80000
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "SEA",
+        "aav_usd": 863125,
+        "total_salary_usd": 850000,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 0,
+        "minor_league_salary_usd": 80000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 850000
+    },
+    "8486024": {
+      "nhl_id": 8486024,
+      "nhlpa_player_id": 17480,
+      "name": "Alexander Bilecki",
+      "position": "D",
+      "slug": "alexander-bilecki",
+      "current_team_tricode": "TOR",
+      "current_team_slug": "toronto-maple-leafs",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/toronto-maple-leafs",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/17480/alexander-bilecki",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "TOR",
+          "aav_usd": 1007500,
+          "total_salary_usd": 952500,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 102500,
+          "minor_league_salary_usd": 87500
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "TOR",
+        "aav_usd": 1007500,
+        "total_salary_usd": 952500,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 102500,
+        "minor_league_salary_usd": 87500,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 952500
     }
   }
 }
