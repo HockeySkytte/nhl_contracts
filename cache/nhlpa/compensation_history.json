@@ -1,6 +1,6 @@
 {
   "source": "NHLPA Official Compensation by Team (https://www.nhlpa.com/compensation-by-team)",
-  "generated_at_utc": "2026-12-05T19:02:05Z",
+  "generated_at_utc": "2026-12-06T19:00:26Z",
   "seasons": {
     "2010-11": 1465,
     "2011-12": 1520,
@@ -18,7 +18,7 @@
     "2023-24": 1553,
     "2024-25": 1537,
     "2025-26": 1488,
-    "2026-27": 1415
+    "2026-27": 1416
   },
   "total_unique_players": 4700,
   "players": {
@@ -50763,9 +50763,9 @@
       "name": "Nino Niederreiter",
       "position": "R",
       "slug": "nino-niederreiter",
-      "current_team_tricode": "WPG",
-      "current_team_slug": "winnipeg-jets",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/winnipeg-jets",
+      "current_team_tricode": "NSH",
+      "current_team_slug": "nashville-predators",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/nashville-predators",
       "nhlpa_player_url": "https://www.nhlpa.com/player/642/nino-niederreiter",
       "yearly_compensation": {
         "2010-11": {
@@ -50897,7 +50897,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "WPG",
+          "team": "NSH",
           "aav_usd": 4000000,
           "total_salary_usd": 3500000,
           "base_salary_usd": 3500000,
@@ -50907,7 +50907,7 @@
       },
       "inferred_contract_start_season": "2022-23",
       "current_2026_27": {
-        "team": "WPG",
+        "team": "NSH",
         "aav_usd": 4000000,
         "total_salary_usd": 3500000,
         "base_salary_usd": 3500000,
@@ -118399,9 +118399,9 @@
       "name": "Vladimir Tarasenko",
       "position": "R",
       "slug": "vladimir-tarasenko",
-      "current_team_tricode": null,
-      "current_team_slug": null,
-      "nhlpa_compensation_url": null,
+      "current_team_tricode": "NYR",
+      "current_team_slug": "new-york-rangers",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/new-york-rangers",
       "nhlpa_player_url": "https://www.nhlpa.com/player/144/vladimir-tarasenko",
       "yearly_compensation": {
         "2012-13": {
@@ -118515,8 +118515,28 @@
           "base_salary_usd": 4750000,
           "signing_bonus_usd": 0,
           "minor_league_salary_usd": 0
+        },
+        "2026-27": {
+          "team": "NYR",
+          "aav_usd": 2500000,
+          "total_salary_usd": 2500000,
+          "base_salary_usd": 2150000,
+          "signing_bonus_usd": 350000,
+          "minor_league_salary_usd": 0
         }
-      }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "NYR",
+        "aav_usd": 2500000,
+        "total_salary_usd": 2500000,
+        "base_salary_usd": 2150000,
+        "signing_bonus_usd": 350000,
+        "minor_league_salary_usd": 0,
+        "two_way": false
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 2500000
     },
     "8476412": {
       "nhl_id": 8476412,
@@ -199406,9 +199426,9 @@
       "name": "Ilya Lyubushkin",
       "position": "D",
       "slug": "ilya-lyubushkin",
-      "current_team_tricode": "NSH",
-      "current_team_slug": "nashville-predators",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/nashville-predators",
+      "current_team_tricode": "WPG",
+      "current_team_slug": "winnipeg-jets",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/winnipeg-jets",
       "nhlpa_player_url": "https://www.nhlpa.com/player/185/ilya-lyubushkin",
       "yearly_compensation": {
         "2018-19": {
@@ -199476,7 +199496,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "NSH",
+          "team": "WPG",
           "aav_usd": 3250000,
           "total_salary_usd": 2400000,
           "base_salary_usd": 2400000,
@@ -199486,7 +199506,7 @@
       },
       "inferred_contract_start_season": "2024-25",
       "current_2026_27": {
-        "team": "NSH",
+        "team": "WPG",
         "aav_usd": 3250000,
         "total_salary_usd": 2400000,
         "base_salary_usd": 2400000,
