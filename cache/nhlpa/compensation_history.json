@@ -1,6 +1,6 @@
 {
   "source": "NHLPA Official Compensation by Team (https://www.nhlpa.com/compensation-by-team)",
-  "generated_at_utc": "2026-12-06T19:00:26Z",
+  "generated_at_utc": "2026-12-08T22:11:39Z",
   "seasons": {
     "2010-11": 1465,
     "2011-12": 1520,
@@ -18,9 +18,9 @@
     "2023-24": 1553,
     "2024-25": 1537,
     "2025-26": 1488,
-    "2026-27": 1416
+    "2026-27": 1418
   },
-  "total_unique_players": 4700,
+  "total_unique_players": 4702,
   "players": {
     "8474034": {
       "nhl_id": 8474034,
@@ -178506,9 +178506,9 @@
       "name": "Andreas Englund",
       "position": "D",
       "slug": "andreas-englund",
-      "current_team_tricode": "DET",
-      "current_team_slug": "detroit-red-wings",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/detroit-red-wings",
+      "current_team_tricode": "CGY",
+      "current_team_slug": "calgary-flames",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/calgary-flames",
       "nhlpa_player_url": "https://www.nhlpa.com/player/153/andreas-englund",
       "yearly_compensation": {
         "2016-17": {
@@ -178576,7 +178576,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "DET",
+          "team": "CGY",
           "aav_usd": 900000,
           "total_salary_usd": 900000,
           "base_salary_usd": 900000,
@@ -178586,7 +178586,7 @@
       },
       "inferred_contract_start_season": "2026-27",
       "current_2026_27": {
-        "team": "DET",
+        "team": "CGY",
         "aav_usd": 900000,
         "total_salary_usd": 900000,
         "base_salary_usd": 900000,
@@ -283897,6 +283897,72 @@
       },
       "observed_contract_years": 1,
       "observed_mean_salary_usd": 952500
+    },
+    "8483833": {
+      "nhl_id": 8483833,
+      "nhlpa_player_id": 16925,
+      "name": "Atley Calvert",
+      "position": "C",
+      "slug": "atley-calvert",
+      "current_team_tricode": "PIT",
+      "current_team_slug": "pittsburgh-penguins",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/pittsburgh-penguins",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/16925/atley-calvert",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "PIT",
+          "aav_usd": 930000,
+          "total_salary_usd": 905000,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 55000,
+          "minor_league_salary_usd": 85000
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "PIT",
+        "aav_usd": 930000,
+        "total_salary_usd": 905000,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 55000,
+        "minor_league_salary_usd": 85000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 905000
+    },
+    "8481163": {
+      "nhl_id": 8481163,
+      "nhlpa_player_id": 5173,
+      "name": "Chase Wouters",
+      "position": "C",
+      "slug": "chase-wouters",
+      "current_team_tricode": "VAN",
+      "current_team_slug": "vancouver-canucks",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/vancouver-canucks",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/5173/chase-wouters",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "VAN",
+          "aav_usd": 850000,
+          "total_salary_usd": 850000,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 0,
+          "minor_league_salary_usd": 425000
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "VAN",
+        "aav_usd": 850000,
+        "total_salary_usd": 850000,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 0,
+        "minor_league_salary_usd": 425000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 850000
     }
   }
 }

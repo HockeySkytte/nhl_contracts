@@ -1,21 +1,21 @@
 {
   "license": "CC0-1.0",
   "span": "2010-11 through 2026-27 (17 seasons)",
-  "generated_at_utc": "2026-12-06T19:00:27Z",
+  "generated_at_utc": "2026-12-08T22:11:41Z",
   "totals": {
     "seasons": 17,
-    "unique_players": 4700,
-    "player_bios_matched": 4700,
-    "player_season_records": 25723,
-    "total_contracts": 12106,
-    "contracts_with_signing_status": 12106,
+    "unique_players": 4702,
+    "player_bios_matched": 4702,
+    "player_season_records": 25725,
+    "total_contracts": 12108,
+    "contracts_with_signing_status": 12108,
     "contracts_with_expiry_status": 11494,
     "complete_uncensored_contracts": 9225,
     "calculated_aav_exact_match_pct": 97.2,
     "signing_status_breakdown": {
-      "UFA": 4503,
+      "UFA": 4504,
       "RFA": 3827,
-      "ELC": 3776
+      "ELC": 3777
     },
     "expiry_status_breakdown": {
       "UFA": 6384,
@@ -153,12 +153,12 @@
       "two_way_players": 756
     },
     "2026-27": {
-      "players": 1416,
-      "total_aav_usd": 3753456756,
-      "total_salary_usd": 3792157746,
-      "total_base_salary_usd": 2868127206,
-      "total_signing_bonus_usd": 924030540,
-      "two_way_players": 680
+      "players": 1418,
+      "total_aav_usd": 3755236756,
+      "total_salary_usd": 3793912746,
+      "total_base_salary_usd": 2869827206,
+      "total_signing_bonus_usd": 924085540,
+      "two_way_players": 682
     }
   }
 }
