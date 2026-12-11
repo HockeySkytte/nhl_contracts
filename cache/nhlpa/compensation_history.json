@@ -1,6 +1,6 @@
 {
   "source": "NHLPA Official Compensation by Team (https://www.nhlpa.com/compensation-by-team)",
-  "generated_at_utc": "2026-12-08T22:11:39Z",
+  "generated_at_utc": "2026-12-11T04:04:58Z",
   "seasons": {
     "2010-11": 1465,
     "2011-12": 1520,
@@ -18,9 +18,9 @@
     "2023-24": 1553,
     "2024-25": 1537,
     "2025-26": 1488,
-    "2026-27": 1418
+    "2026-27": 1419
   },
-  "total_unique_players": 4702,
+  "total_unique_players": 4703,
   "players": {
     "8474034": {
       "nhl_id": 8474034,
@@ -283963,6 +283963,39 @@
       },
       "observed_contract_years": 1,
       "observed_mean_salary_usd": 850000
+    },
+    "8485630": {
+      "nhl_id": 8485630,
+      "nhlpa_player_id": 17282,
+      "name": "Owen Griffin",
+      "position": "C",
+      "slug": "owen-griffin",
+      "current_team_tricode": "CBJ",
+      "current_team_slug": "columbus-blue-jackets",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/columbus-blue-jackets",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/17282/owen-griffin",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "CBJ",
+          "aav_usd": 995000,
+          "total_salary_usd": 945000,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 95000,
+          "minor_league_salary_usd": 85000
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "CBJ",
+        "aav_usd": 995000,
+        "total_salary_usd": 945000,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 95000,
+        "minor_league_salary_usd": 85000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 945000
     }
   }
 }
