@@ -1,14 +1,14 @@
 {
   "license": "CC0-1.0",
   "span": "2015-16 through 2026-27 (12 seasons)",
-  "generated_at_utc": "2026-12-05T19:02:08Z",
+  "generated_at_utc": "2026-12-12T03:55:30Z",
   "totals": {
     "seasons": 12,
-    "total_trades": 1320,
+    "total_trades": 1321,
     "parsed_both_ways_trades": 1319,
     "parsed_both_ways_pct": 100.0,
     "three_team_trades": 18,
-    "total_asset_rows": 3814,
+    "total_asset_rows": 3816,
     "player_assets": 2352,
     "player_assets_with_nhl_id": 2058,
     "player_id_match_pct": 87.5,
@@ -49,6 +49,6 @@
     "2023-24": 122,
     "2024-25": 141,
     "2025-26": 154,
-    "2026-27": 32
+    "2026-27": 33
   }
 }

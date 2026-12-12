@@ -1,6 +1,6 @@
 {
   "source": "NHLPA Official Compensation by Team (https://www.nhlpa.com/compensation-by-team)",
-  "generated_at_utc": "2026-12-11T04:04:58Z",
+  "generated_at_utc": "2026-12-12T03:55:29Z",
   "seasons": {
     "2010-11": 1465,
     "2011-12": 1520,
@@ -18,9 +18,9 @@
     "2023-24": 1553,
     "2024-25": 1537,
     "2025-26": 1488,
-    "2026-27": 1419
+    "2026-27": 1420
   },
-  "total_unique_players": 4703,
+  "total_unique_players": 4704,
   "players": {
     "8474034": {
       "nhl_id": 8474034,
@@ -217092,9 +217092,9 @@
       "name": "Ryan McLeod",
       "position": "C",
       "slug": "ryan-mcleod",
-      "current_team_tricode": "BUF",
-      "current_team_slug": "buffalo-sabres",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/buffalo-sabres",
+      "current_team_tricode": "NYR",
+      "current_team_slug": "new-york-rangers",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/new-york-rangers",
       "nhlpa_player_url": "https://www.nhlpa.com/player/280/ryan-mcleod",
       "yearly_compensation": {
         "2019-20": {
@@ -217154,7 +217154,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "BUF",
+          "team": "NYR",
           "aav_usd": 5000000,
           "total_salary_usd": 5000000,
           "base_salary_usd": 5000000,
@@ -217164,7 +217164,7 @@
       },
       "inferred_contract_start_season": "2025-26",
       "current_2026_27": {
-        "team": "BUF",
+        "team": "NYR",
         "aav_usd": 5000000,
         "total_salary_usd": 5000000,
         "base_salary_usd": 5000000,
@@ -241855,9 +241855,9 @@
       "name": "Braden Schneider",
       "position": "D",
       "slug": "braden-schneider",
-      "current_team_tricode": "NYR",
-      "current_team_slug": "new-york-rangers",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/new-york-rangers",
+      "current_team_tricode": "BUF",
+      "current_team_slug": "buffalo-sabres",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/buffalo-sabres",
       "nhlpa_player_url": "https://www.nhlpa.com/player/94/braden-schneider",
       "yearly_compensation": {
         "2021-22": {
@@ -241901,7 +241901,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "NYR",
+          "team": "BUF",
           "aav_usd": 5500000,
           "total_salary_usd": 5500000,
           "base_salary_usd": 5500000,
@@ -241911,7 +241911,7 @@
       },
       "inferred_contract_start_season": "2026-27",
       "current_2026_27": {
-        "team": "NYR",
+        "team": "BUF",
         "aav_usd": 5500000,
         "total_salary_usd": 5500000,
         "base_salary_usd": 5500000,
@@ -283996,6 +283996,39 @@
       },
       "observed_contract_years": 1,
       "observed_mean_salary_usd": 945000
+    },
+    "8486031": {
+      "nhl_id": 8486031,
+      "nhlpa_player_id": 17416,
+      "name": "Jaxon Cover",
+      "position": "RW",
+      "slug": "jaxon-cover",
+      "current_team_tricode": "OTT",
+      "current_team_slug": "ottawa-senators",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/ottawa-senators",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/17416/jaxon-cover",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "OTT",
+          "aav_usd": 1075000,
+          "total_salary_usd": 1025000,
+          "base_salary_usd": 922500,
+          "signing_bonus_usd": 102500,
+          "minor_league_salary_usd": 87500
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "OTT",
+        "aav_usd": 1075000,
+        "total_salary_usd": 1025000,
+        "base_salary_usd": 922500,
+        "signing_bonus_usd": 102500,
+        "minor_league_salary_usd": 87500,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 1025000
     }
   }
 }
