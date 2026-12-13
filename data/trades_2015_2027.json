@@ -2,14 +2,14 @@
   "summary": {
     "license": "CC0-1.0",
     "span": "2015-16 through 2026-27 (12 seasons)",
-    "generated_at_utc": "2026-12-12T03:55:30Z",
+    "generated_at_utc": "2026-12-13T02:32:20Z",
     "totals": {
       "seasons": 12,
-      "total_trades": 1321,
+      "total_trades": 1322,
       "parsed_both_ways_trades": 1319,
       "parsed_both_ways_pct": 100.0,
       "three_team_trades": 18,
-      "total_asset_rows": 3816,
+      "total_asset_rows": 3820,
       "player_assets": 2352,
       "player_assets_with_nhl_id": 2058,
       "player_id_match_pct": 87.5,
@@ -50,10 +50,97 @@
       "2023-24": 122,
       "2024-25": 141,
       "2025-26": 154,
-      "2026-27": 33
+      "2026-27": 34
     }
   },
   "trades": [
+    {
+      "trade_id": "202627_20261212_d90055af",
+      "season": "2026-27",
+      "trade_date": "2026-12-12",
+      "num_teams": 2,
+      "is_three_team": false,
+      "teams": [
+        "LAK",
+        "PHI"
+      ],
+      "summary": "Los Angeles Kings acquire Riley Thompson and a 4th-round pick in the 2027 NHL Draft from the Philadelphia Flyers in exchange for Erik Portillo and a 5th-round pick in the 2027 NHL Draft.",
+      "assets_by_team": {
+        "LAK": [
+          {
+            "asset_type": "player",
+            "player_id": null,
+            "player_name": "Riley Thompson",
+            "position": null,
+            "raw": "Riley Thompson"
+          },
+          {
+            "asset_type": "draft_pick",
+            "pick_year": 2027,
+            "pick_round": 4,
+            "pick_conditional": false,
+            "pick_original_team": null,
+            "raw": "a 4th-round pick in the 2027 NHL Draft",
+            "pick_status": "upcoming"
+          }
+        ],
+        "PHI": [
+          {
+            "asset_type": "player",
+            "player_id": 8481707,
+            "player_name": "Erik Portillo",
+            "position": "G",
+            "raw": "Erik Portillo"
+          },
+          {
+            "asset_type": "draft_pick",
+            "pick_year": 2027,
+            "pick_round": 5,
+            "pick_conditional": false,
+            "pick_original_team": null,
+            "raw": "a 5th-round pick in the 2027 NHL Draft",
+            "pick_status": "upcoming"
+          }
+        ]
+      },
+      "players_traded": [
+        {
+          "to_team": "LAK",
+          "player_id": null,
+          "player_name": "Riley Thompson",
+          "asset_type": "player"
+        },
+        {
+          "to_team": "PHI",
+          "player_id": 8481707,
+          "player_name": "Erik Portillo",
+          "asset_type": "player"
+        }
+      ],
+      "draft_picks_traded": [
+        {
+          "to_team": "LAK",
+          "year": 2027,
+          "round": 4,
+          "conditional": false,
+          "original_team": null,
+          "pick_status": "upcoming"
+        },
+        {
+          "to_team": "PHI",
+          "year": 2027,
+          "round": 5,
+          "conditional": false,
+          "original_team": null,
+          "pick_status": "upcoming"
+        }
+      ],
+      "has_retained_salary": false,
+      "retained_salary": [],
+      "has_future_considerations": false,
+      "trade_article_url": "https://www.nhl.com/kings/news/la-kings-acquire-forward-riley-thompson-from-philadelphia-flyers",
+      "tracker_url": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades"
+    },
     {
       "trade_id": "202627_20261210_e8ebe2f5",
       "season": "2026-27",
