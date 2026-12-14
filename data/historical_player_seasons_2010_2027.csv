@@ -23813,6 +23813,7 @@ season,player_id,player_name,position,team,aav_usd,total_salary_usd,base_salary_
 2023-24,8482718,Matvey Petrov,L,EDM,816000,860000,775000,85000,75000,True,https://www.nhlpa.com/compensation-by-team
 2024-25,8482718,Matvey Petrov,L,EDM,816000,775000,775000,0,75000,True,https://www.nhlpa.com/compensation-by-team
 2025-26,8482718,Matvey Petrov,L,EDM,816000,775000,775000,0,75000,True,https://www.nhlpa.com/compensation-by-team
+2026-27,8482719,Ty Gallagher,D,BOS,953750,900000,850000,50000,87500,True,https://www.nhlpa.com/compensation/boston-bruins
 2022-23,8482720,Matthew Knies,L,TOR,925000,925000,832500,92500,80000,True,https://www.nhlpa.com/compensation/columbus-blue-jackets
 2023-24,8482720,Matthew Knies,L,TOR,925000,925000,832500,92500,80000,True,https://www.nhlpa.com/compensation/columbus-blue-jackets
 2024-25,8482720,Matthew Knies,L,TOR,925000,925000,832500,92500,80000,True,https://www.nhlpa.com/compensation/columbus-blue-jackets
@@ -25698,6 +25699,7 @@ season,player_id,player_name,position,team,aav_usd,total_salary_usd,base_salary_
 2026-27,8485635,Gabriel Chiarot,R,VAN,925000,925000,850000,75000,85000,True,https://www.nhlpa.com/compensation/vancouver-canucks
 2026-27,8485636,Daniel Nieminen,D,NSH,975000,925000,850000,75000,70000,True,https://www.nhlpa.com/compensation/nashville-predators
 2026-27,8485661,Alexander Weiermair,C,VGK,975000,925000,850000,75000,85000,True,https://www.nhlpa.com/compensation/vegas-golden-knights
+2026-27,8485678,Grant Spada,D,TBL,1007500,952500,850000,102500,85000,True,https://www.nhlpa.com/compensation/tampa-bay-lightning
 2025-26,8485702,Maxim Shabanov,R,MIN,975000,975000,877500,97500,85000,True,https://www.nhlpa.com/compensation/minnesota-wild
 2026-27,8485702,Maxim Shabanov,R,MIN,1600000,1600000,1600000,0,0,False,https://www.nhlpa.com/compensation/minnesota-wild
 2026-27,8485957,Alberts Smits,D,NYR,1075000,1025000,922500,102500,87500,True,https://www.nhlpa.com/compensation/new-york-rangers

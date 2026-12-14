@@ -1,4 +1,6 @@
 trade_id,season,trade_date,receiving_team,from_team,asset_type,player_id,player_name,position,pick_year,pick_round,pick_overall,pick_in_round,pick_conditional,pick_original_team,pick_history,pick_status,pick_resolution_method,drafted_by_team,drafted_player_id,drafted_player_name,drafted_player_position,raw_asset,trade_article_url
+202627_20261213_ad1c1418,2026-27,2026-12-13,NYR,ANA,player,8484396,Yegor Sidorov,,,,,,,,,,,,,,,Yegor Sidorov,https://www.nhl.com/rangers/news/rangers-acquire-yegor-sidorov-in-exchange-for-dylan-roobroeck
+202627_20261213_ad1c1418,2026-27,2026-12-13,ANA,NYR,player,,Dylan Roobroeck,,,,,,,,,,,,,,,Dylan Roobroeck,https://www.nhl.com/rangers/news/rangers-acquire-yegor-sidorov-in-exchange-for-dylan-roobroeck
 202627_20261212_d90055af,2026-27,2026-12-12,LAK,PHI,player,,Riley Thompson,,,,,,,,,,,,,,,Riley Thompson,https://www.nhl.com/kings/news/la-kings-acquire-forward-riley-thompson-from-philadelphia-flyers
 202627_20261212_d90055af,2026-27,2026-12-12,LAK,PHI,draft_pick,,,,2027,4,,,False,,,upcoming,,,,,,a 4th-round pick in the 2027 NHL Draft,https://www.nhl.com/kings/news/la-kings-acquire-forward-riley-thompson-from-philadelphia-flyers
 202627_20261212_d90055af,2026-27,2026-12-12,PHI,LAK,player,8481707,Erik Portillo,G,,,,,,,,,,,,,,Erik Portillo,https://www.nhl.com/kings/news/la-kings-acquire-forward-riley-thompson-from-philadelphia-flyers

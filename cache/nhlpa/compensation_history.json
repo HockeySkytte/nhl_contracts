@@ -1,6 +1,6 @@
 {
   "source": "NHLPA Official Compensation by Team (https://www.nhlpa.com/compensation-by-team)",
-  "generated_at_utc": "2026-12-12T03:55:29Z",
+  "generated_at_utc": "2026-12-14T02:19:20Z",
   "seasons": {
     "2010-11": 1465,
     "2011-12": 1520,
@@ -18,9 +18,9 @@
     "2023-24": 1553,
     "2024-25": 1537,
     "2025-26": 1488,
-    "2026-27": 1420
+    "2026-27": 1422
   },
-  "total_unique_players": 4704,
+  "total_unique_players": 4706,
   "players": {
     "8474034": {
       "nhl_id": 8474034,
@@ -284029,6 +284029,72 @@
       },
       "observed_contract_years": 1,
       "observed_mean_salary_usd": 1025000
+    },
+    "8482719": {
+      "nhl_id": 8482719,
+      "nhlpa_player_id": 16683,
+      "name": "Ty Gallagher",
+      "position": null,
+      "slug": "ty-gallagher",
+      "current_team_tricode": "BOS",
+      "current_team_slug": "boston-bruins",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/boston-bruins",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/16683/ty-gallagher",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "BOS",
+          "aav_usd": 953750,
+          "total_salary_usd": 900000,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 50000,
+          "minor_league_salary_usd": 87500
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "BOS",
+        "aav_usd": 953750,
+        "total_salary_usd": 900000,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 50000,
+        "minor_league_salary_usd": 87500,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 900000
+    },
+    "8485678": {
+      "nhl_id": 8485678,
+      "nhlpa_player_id": 17220,
+      "name": "Grant Spada",
+      "position": "D",
+      "slug": "grant-spada",
+      "current_team_tricode": "TBL",
+      "current_team_slug": "tampa-bay-lightning",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/tampa-bay-lightning",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/17220/grant-spada",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "TBL",
+          "aav_usd": 1007500,
+          "total_salary_usd": 952500,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 102500,
+          "minor_league_salary_usd": 85000
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "TBL",
+        "aav_usd": 1007500,
+        "total_salary_usd": 952500,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 102500,
+        "minor_league_salary_usd": 85000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 952500
     }
   }
 }

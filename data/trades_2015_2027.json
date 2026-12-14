@@ -2,14 +2,14 @@
   "summary": {
     "license": "CC0-1.0",
     "span": "2015-16 through 2026-27 (12 seasons)",
-    "generated_at_utc": "2026-12-13T02:32:20Z",
+    "generated_at_utc": "2026-12-14T02:19:22Z",
     "totals": {
       "seasons": 12,
-      "total_trades": 1322,
+      "total_trades": 1323,
       "parsed_both_ways_trades": 1319,
       "parsed_both_ways_pct": 100.0,
       "three_team_trades": 18,
-      "total_asset_rows": 3820,
+      "total_asset_rows": 3822,
       "player_assets": 2352,
       "player_assets_with_nhl_id": 2058,
       "player_id_match_pct": 87.5,
@@ -50,10 +50,62 @@
       "2023-24": 122,
       "2024-25": 141,
       "2025-26": 154,
-      "2026-27": 34
+      "2026-27": 35
     }
   },
   "trades": [
+    {
+      "trade_id": "202627_20261213_ad1c1418",
+      "season": "2026-27",
+      "trade_date": "2026-12-13",
+      "num_teams": 2,
+      "is_three_team": false,
+      "teams": [
+        "NYR",
+        "ANA"
+      ],
+      "summary": "New York Rangers acquire Yegor Sidorov from the Anaheim Ducks in exchange for Dylan Roobroeck.",
+      "assets_by_team": {
+        "NYR": [
+          {
+            "asset_type": "player",
+            "player_id": 8484396,
+            "player_name": "Yegor Sidorov",
+            "position": null,
+            "raw": "Yegor Sidorov"
+          }
+        ],
+        "ANA": [
+          {
+            "asset_type": "player",
+            "player_id": null,
+            "player_name": "Dylan Roobroeck",
+            "position": null,
+            "raw": "Dylan Roobroeck"
+          }
+        ]
+      },
+      "players_traded": [
+        {
+          "to_team": "NYR",
+          "player_id": 8484396,
+          "player_name": "Yegor Sidorov",
+          "asset_type": "player"
+        },
+        {
+          "to_team": "ANA",
+          "player_id": null,
+          "player_name": "Dylan Roobroeck",
+          "asset_type": "player"
+        }
+      ],
+      "draft_picks_traded": [],
+      "has_retained_salary": false,
+      "retained_salary": [],
+      "has_future_considerations": false,
+      "trade_article_url": "https://www.nhl.com/rangers/news/rangers-acquire-yegor-sidorov-in-exchange-for-dylan-roobroeck",
+      "tracker_url": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades"
+    },
     {
       "trade_id": "202627_20261212_d90055af",
       "season": "2026-27",
