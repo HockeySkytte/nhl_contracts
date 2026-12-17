@@ -1,6 +1,6 @@
 {
   "source": "NHLPA Official Compensation by Team (https://www.nhlpa.com/compensation-by-team)",
-  "generated_at_utc": "2026-12-14T02:19:20Z",
+  "generated_at_utc": "2026-12-17T17:02:15Z",
   "seasons": {
     "2010-11": 1465,
     "2011-12": 1520,
@@ -18,7 +18,7 @@
     "2023-24": 1553,
     "2024-25": 1537,
     "2025-26": 1488,
-    "2026-27": 1422
+    "2026-27": 1423
   },
   "total_unique_players": 4706,
   "players": {
@@ -228896,9 +228896,9 @@
       "name": "Arthur Kaliyev",
       "position": "R",
       "slug": "arthur-kaliyev",
-      "current_team_tricode": null,
-      "current_team_slug": null,
-      "nhlpa_compensation_url": null,
+      "current_team_tricode": "MIN",
+      "current_team_slug": "minnesota-wild",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/minnesota-wild",
       "nhlpa_player_url": "https://www.nhlpa.com/player/86/arthur-kaliyev",
       "yearly_compensation": {
         "2020-21": {
@@ -228948,8 +228948,28 @@
           "base_salary_usd": 775000,
           "signing_bonus_usd": 0,
           "minor_league_salary_usd": 425000
+        },
+        "2026-27": {
+          "team": "MIN",
+          "aav_usd": 850000,
+          "total_salary_usd": 850000,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 0,
+          "minor_league_salary_usd": 250000
         }
-      }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "MIN",
+        "aav_usd": 850000,
+        "total_salary_usd": 850000,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 0,
+        "minor_league_salary_usd": 250000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 850000
     },
     "8482124": {
       "nhl_id": 8482124,
@@ -246078,9 +246098,9 @@
       "name": "Vincent Iorio",
       "position": "D",
       "slug": "vincent-iorio",
-      "current_team_tricode": "NYR",
-      "current_team_slug": "new-york-rangers",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/new-york-rangers",
+      "current_team_tricode": "VAN",
+      "current_team_slug": "vancouver-canucks",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/vancouver-canucks",
       "nhlpa_player_url": "https://www.nhlpa.com/player/5140/vincent-iorio",
       "yearly_compensation": {
         "2021-22": {
@@ -246124,7 +246144,7 @@
           "minor_league_salary_usd": 80000
         },
         "2026-27": {
-          "team": "NYR",
+          "team": "VAN",
           "aav_usd": 850000,
           "total_salary_usd": 850000,
           "base_salary_usd": 850000,
@@ -246134,7 +246154,7 @@
       },
       "inferred_contract_start_season": "2026-27",
       "current_2026_27": {
-        "team": "NYR",
+        "team": "VAN",
         "aav_usd": 850000,
         "total_salary_usd": 850000,
         "base_salary_usd": 850000,
@@ -266831,9 +266851,9 @@
       "name": "Yegor Sidorov",
       "position": null,
       "slug": "yegor-sidorov",
-      "current_team_tricode": "ANA",
-      "current_team_slug": "anaheim-ducks",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/anaheim-ducks",
+      "current_team_tricode": "NYR",
+      "current_team_slug": "new-york-rangers",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/new-york-rangers",
       "nhlpa_player_url": "https://www.nhlpa.com/player/5621/yegor-sidorov",
       "yearly_compensation": {
         "2024-25": {
@@ -266853,7 +266873,7 @@
           "minor_league_salary_usd": 82500
         },
         "2026-27": {
-          "team": "ANA",
+          "team": "NYR",
           "aav_usd": 890000,
           "total_salary_usd": 940000,
           "base_salary_usd": 850000,
@@ -266863,7 +266883,7 @@
       },
       "inferred_contract_start_season": "2024-25",
       "current_2026_27": {
-        "team": "ANA",
+        "team": "NYR",
         "aav_usd": 890000,
         "total_salary_usd": 940000,
         "base_salary_usd": 850000,
@@ -274664,9 +274684,9 @@
       "name": "Victor Mancini",
       "position": "D",
       "slug": "victor-mancini",
-      "current_team_tricode": "VAN",
-      "current_team_slug": "vancouver-canucks",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/vancouver-canucks",
+      "current_team_tricode": "NYR",
+      "current_team_slug": "new-york-rangers",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/new-york-rangers",
       "nhlpa_player_url": "https://www.nhlpa.com/player/5753/victor-mancini",
       "yearly_compensation": {
         "2024-25": {
@@ -274686,7 +274706,7 @@
           "minor_league_salary_usd": 82500
         },
         "2026-27": {
-          "team": "VAN",
+          "team": "NYR",
           "aav_usd": 1000000,
           "total_salary_usd": 950000,
           "base_salary_usd": 950000,
@@ -274696,7 +274716,7 @@
       },
       "inferred_contract_start_season": "2026-27",
       "current_2026_27": {
-        "team": "VAN",
+        "team": "NYR",
         "aav_usd": 1000000,
         "total_salary_usd": 950000,
         "base_salary_usd": 950000,

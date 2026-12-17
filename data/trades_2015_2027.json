@@ -2,14 +2,14 @@
   "summary": {
     "license": "CC0-1.0",
     "span": "2015-16 through 2026-27 (12 seasons)",
-    "generated_at_utc": "2026-12-14T02:19:22Z",
+    "generated_at_utc": "2026-12-17T17:02:16Z",
     "totals": {
       "seasons": 12,
-      "total_trades": 1323,
+      "total_trades": 1325,
       "parsed_both_ways_trades": 1319,
       "parsed_both_ways_pct": 100.0,
       "three_team_trades": 18,
-      "total_asset_rows": 3822,
+      "total_asset_rows": 3827,
       "player_assets": 2352,
       "player_assets_with_nhl_id": 2058,
       "player_id_match_pct": 87.5,
@@ -50,10 +50,132 @@
       "2023-24": 122,
       "2024-25": 141,
       "2025-26": 154,
-      "2026-27": 35
+      "2026-27": 37
     }
   },
   "trades": [
+    {
+      "trade_id": "202627_20261216_50945016",
+      "season": "2026-27",
+      "trade_date": "2026-12-16",
+      "num_teams": 2,
+      "is_three_team": false,
+      "teams": [
+        "NYR",
+        "VAN"
+      ],
+      "summary": "New York Rangers acquire defenseman Victor Mancini from the Vancouver Canucks in exchange for defenseman Vincent Iorio and a conditional 6th-round pick in the 2027 NHL Draft.",
+      "assets_by_team": {
+        "NYR": [
+          {
+            "asset_type": "player",
+            "player_id": 8483768,
+            "player_name": "Victor Mancini",
+            "position": "D",
+            "raw": "defenseman Victor Mancini"
+          }
+        ],
+        "VAN": [
+          {
+            "asset_type": "player",
+            "player_id": 8482861,
+            "player_name": "Vincent Iorio",
+            "position": "D",
+            "raw": "defenseman Vincent Iorio"
+          },
+          {
+            "asset_type": "draft_pick",
+            "pick_year": 2027,
+            "pick_round": 6,
+            "pick_conditional": true,
+            "pick_original_team": null,
+            "raw": "a conditional 6th-round pick in the 2027 NHL Draft",
+            "pick_status": "upcoming"
+          }
+        ]
+      },
+      "players_traded": [
+        {
+          "to_team": "NYR",
+          "player_id": 8483768,
+          "player_name": "Victor Mancini",
+          "asset_type": "player"
+        },
+        {
+          "to_team": "VAN",
+          "player_id": 8482861,
+          "player_name": "Vincent Iorio",
+          "asset_type": "player"
+        }
+      ],
+      "draft_picks_traded": [
+        {
+          "to_team": "VAN",
+          "year": 2027,
+          "round": 6,
+          "conditional": true,
+          "original_team": null,
+          "pick_status": "upcoming"
+        }
+      ],
+      "has_retained_salary": false,
+      "retained_salary": [],
+      "has_future_considerations": false,
+      "trade_article_url": "https://www.nhl.com/rangers/news/rangers-acquire-victor-mancini-in-exchange-for-vincent-iorio-and-conditional-sixth-round-draft-pick-in-2027-draft",
+      "tracker_url": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades"
+    },
+    {
+      "trade_id": "202627_20261216_4233abf5",
+      "season": "2026-27",
+      "trade_date": "2026-12-16",
+      "num_teams": 2,
+      "is_three_team": false,
+      "teams": [
+        "PIT",
+        "EDM"
+      ],
+      "summary": "Pittsburgh Penguins acquire forward Brady Stonehouse from the Edmonton Oilers in exchange for forward Justin Brazeau.",
+      "assets_by_team": {
+        "PIT": [
+          {
+            "asset_type": "player",
+            "player_id": 8483847,
+            "player_name": "Brady Stonehouse",
+            "position": "F",
+            "raw": "forward Brady Stonehouse"
+          }
+        ],
+        "EDM": [
+          {
+            "asset_type": "player",
+            "player_id": 8479638,
+            "player_name": "Justin Brazeau",
+            "position": "R",
+            "raw": "forward Justin Brazeau"
+          }
+        ]
+      },
+      "players_traded": [
+        {
+          "to_team": "PIT",
+          "player_id": 8483847,
+          "player_name": "Brady Stonehouse",
+          "asset_type": "player"
+        },
+        {
+          "to_team": "EDM",
+          "player_id": 8479638,
+          "player_name": "Justin Brazeau",
+          "asset_type": "player"
+        }
+      ],
+      "draft_picks_traded": [],
+      "has_retained_salary": false,
+      "retained_salary": [],
+      "has_future_considerations": false,
+      "trade_article_url": "https://www.nhl.com/penguins/news/penguins-acquire-forward-brady-stonehouse-from-edmonton-in-exchange-for-justin-brazeau",
+      "tracker_url": "https://www.nhl.com/news/topic/trade-coverage/2026-27-nhl-trades"
+    },
     {
       "trade_id": "202627_20261213_ad1c1418",
       "season": "2026-27",
