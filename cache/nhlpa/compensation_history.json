@@ -1,6 +1,6 @@
 {
   "source": "NHLPA Official Compensation by Team (https://www.nhlpa.com/compensation-by-team)",
-  "generated_at_utc": "2026-12-17T17:02:15Z",
+  "generated_at_utc": "2026-12-19T15:40:00Z",
   "seasons": {
     "2010-11": 1465,
     "2011-12": 1520,
@@ -257960,9 +257960,9 @@
       "name": "Justin Brazeau",
       "position": "R",
       "slug": "justin-brazeau",
-      "current_team_tricode": "PIT",
-      "current_team_slug": "pittsburgh-penguins",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/pittsburgh-penguins",
+      "current_team_tricode": "EDM",
+      "current_team_slug": "edmonton-oilers",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/edmonton-oilers",
       "nhlpa_player_url": "https://www.nhlpa.com/player/52/justin-brazeau",
       "yearly_compensation": {
         "2023-24": {
@@ -257990,7 +257990,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "PIT",
+          "team": "EDM",
           "aav_usd": 1500000,
           "total_salary_usd": 1500000,
           "base_salary_usd": 1500000,
@@ -258000,7 +258000,7 @@
       },
       "inferred_contract_start_season": "2025-26",
       "current_2026_27": {
-        "team": "PIT",
+        "team": "EDM",
         "aav_usd": 1500000,
         "total_salary_usd": 1500000,
         "base_salary_usd": 1500000,
@@ -260706,9 +260706,9 @@
       "name": "Brady Stonehouse",
       "position": null,
       "slug": "brady-stonehouse",
-      "current_team_tricode": "EDM",
-      "current_team_slug": "edmonton-oilers",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/edmonton-oilers",
+      "current_team_tricode": "PIT",
+      "current_team_slug": "pittsburgh-penguins",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/pittsburgh-penguins",
       "nhlpa_player_url": "https://www.nhlpa.com/player/5566/brady-stonehouse",
       "yearly_compensation": {
         "2023-24": {
@@ -260736,7 +260736,7 @@
           "minor_league_salary_usd": 82500
         },
         "2026-27": {
-          "team": "EDM",
+          "team": "PIT",
           "aav_usd": 846250,
           "total_salary_usd": 850000,
           "base_salary_usd": 850000,
@@ -260746,7 +260746,7 @@
       },
       "inferred_contract_start_season": "2023-24",
       "current_2026_27": {
-        "team": "EDM",
+        "team": "PIT",
         "aav_usd": 846250,
         "total_salary_usd": 850000,
         "base_salary_usd": 850000,
