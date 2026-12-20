@@ -1,6 +1,6 @@
 {
   "source": "NHLPA Official Compensation by Team (https://www.nhlpa.com/compensation-by-team)",
-  "generated_at_utc": "2026-12-19T15:40:00Z",
+  "generated_at_utc": "2026-12-20T15:56:03Z",
   "seasons": {
     "2010-11": 1465,
     "2011-12": 1520,
@@ -237754,9 +237754,9 @@
       "name": "Nick Blankenburg",
       "position": "D",
       "slug": "nick-blankenburg",
-      "current_team_tricode": "TOR",
-      "current_team_slug": "toronto-maple-leafs",
-      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/toronto-maple-leafs",
+      "current_team_tricode": "PIT",
+      "current_team_slug": "pittsburgh-penguins",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/pittsburgh-penguins",
       "nhlpa_player_url": "https://www.nhlpa.com/player/604/nick-blankenburg",
       "yearly_compensation": {
         "2021-22": {
@@ -237800,7 +237800,7 @@
           "minor_league_salary_usd": 0
         },
         "2026-27": {
-          "team": "TOR",
+          "team": "PIT",
           "aav_usd": 1400000,
           "total_salary_usd": 1400000,
           "base_salary_usd": 1400000,
@@ -237810,7 +237810,7 @@
       },
       "inferred_contract_start_season": "2026-27",
       "current_2026_27": {
-        "team": "TOR",
+        "team": "PIT",
         "aav_usd": 1400000,
         "total_salary_usd": 1400000,
         "base_salary_usd": 1400000,
