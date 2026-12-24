@@ -1,22 +1,22 @@
 {
   "license": "CC0-1.0",
   "season": "2026-27",
-  "snapshot_at_utc": "2026-12-23T17:42:19Z",
+  "snapshot_at_utc": "2026-12-24T17:30:39Z",
   "sources": [
     "https://www.espn.com/nhl/injuries",
     "https://www.nhl.com/news"
   ],
   "totals": {
-    "teams_with_injuries": 29,
-    "total_injured_players": 101,
-    "matched_to_nhl_player_id": 101,
+    "teams_with_injuries": 30,
+    "total_injured_players": 114,
+    "matched_to_nhl_player_id": 114,
     "player_id_match_pct": 100.0,
-    "matched_to_aav": 101,
-    "total_injured_aav_usd": 400767460,
-    "linked_to_official_nhl_article": 14,
+    "matched_to_aav": 114,
+    "total_injured_aav_usd": 454631835,
+    "linked_to_official_nhl_article": 17,
     "status_breakdown": {
       "Out": 8,
-      "Injured Reserve": 70,
+      "Injured Reserve": 83,
       "Day-To-Day": 23
     },
     "cap_site_urls": 0
@@ -35,9 +35,9 @@
       "dtd_count": 1
     },
     "BUF": {
-      "injured_players": 5,
-      "injured_aav_usd": 15609714,
-      "ir_count": 3,
+      "injured_players": 6,
+      "injured_aav_usd": 16459714,
+      "ir_count": 4,
       "dtd_count": 2
     },
     "CBJ": {
@@ -82,6 +82,12 @@
       "ir_count": 4,
       "dtd_count": 1
     },
+    "FLA": {
+      "injured_players": 1,
+      "injured_aav_usd": 905000,
+      "ir_count": 1,
+      "dtd_count": 0
+    },
     "LAK": {
       "injured_players": 2,
       "injured_aav_usd": 13125000,
@@ -107,15 +113,15 @@
       "dtd_count": 0
     },
     "NYI": {
-      "injured_players": 6,
-      "injured_aav_usd": 32000000,
-      "ir_count": 5,
+      "injured_players": 7,
+      "injured_aav_usd": 38250000,
+      "ir_count": 6,
       "dtd_count": 1
     },
     "NYR": {
-      "injured_players": 3,
-      "injured_aav_usd": 3482500,
-      "ir_count": 3,
+      "injured_players": 6,
+      "injured_aav_usd": 20741875,
+      "ir_count": 6,
       "dtd_count": 0
     },
     "OTT": {
@@ -125,15 +131,15 @@
       "dtd_count": 0
     },
     "PHI": {
-      "injured_players": 3,
-      "injured_aav_usd": 10500000,
-      "ir_count": 2,
+      "injured_players": 4,
+      "injured_aav_usd": 11600000,
+      "ir_count": 3,
       "dtd_count": 1
     },
     "PIT": {
-      "injured_players": 7,
-      "injured_aav_usd": 28912000,
-      "ir_count": 5,
+      "injured_players": 8,
+      "injured_aav_usd": 33412000,
+      "ir_count": 6,
       "dtd_count": 2
     },
     "SEA": {
@@ -149,9 +155,9 @@
       "dtd_count": 2
     },
     "STL": {
-      "injured_players": 1,
-      "injured_aav_usd": 850000,
-      "ir_count": 1,
+      "injured_players": 2,
+      "injured_aav_usd": 7350000,
+      "ir_count": 2,
       "dtd_count": 0
     },
     "TBL": {
@@ -161,9 +167,9 @@
       "dtd_count": 0
     },
     "TOR": {
-      "injured_players": 4,
-      "injured_aav_usd": 11587500,
-      "ir_count": 4,
+      "injured_players": 6,
+      "injured_aav_usd": 17837500,
+      "ir_count": 6,
       "dtd_count": 0
     },
     "UTA": {
@@ -173,9 +179,9 @@
       "dtd_count": 0
     },
     "VAN": {
-      "injured_players": 6,
-      "injured_aav_usd": 24216667,
-      "ir_count": 6,
+      "injured_players": 7,
+      "injured_aav_usd": 32716667,
+      "ir_count": 7,
       "dtd_count": 0
     },
     "VGK": {
@@ -185,9 +191,9 @@
       "dtd_count": 2
     },
     "WPG": {
-      "injured_players": 4,
-      "injured_aav_usd": 7717000,
-      "ir_count": 2,
+      "injured_players": 5,
+      "injured_aav_usd": 9467000,
+      "ir_count": 3,
       "dtd_count": 2
     },
     "WSH": {
@@ -395,6 +401,26 @@
       "long_comment": "ir",
       "source_url": "https://www.espn.com/nhl/player/_/id/2593315",
       "espn_player_url": "https://www.espn.com/nhl/player/_/id/2593315",
+      "nhl_article_url": null,
+      "nhl_article_date": null
+    },
+    {
+      "team": "BUF",
+      "team_name": "Buffalo Sabres",
+      "player_id": 8476891,
+      "player_name": "Matt Grzelcyk",
+      "position": "D",
+      "aav_usd": 850000,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Lower Body",
+      "injury_detail": "",
+      "injury_side": "",
+      "estimated_return_date": "2026-12-28",
+      "updated_at_utc": "2026-10-13T20:51Z",
+      "short_comment": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffalo News on Tuesday.",
+      "long_comment": "Buffalo placed Grzelcyk on injured reserve Tuesday. He hasn't played since Opening Night against Columbus on Oct. 1. With Rasmus Dahlin (upper body) and Grzelcyk unavailable, the Sabres recalled Dennis Gilbert from AHL Rochester to play against Montreal on Tuesday.",
+      "source_url": "https://www.espn.com/nhl/player/_/id/3069448",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/3069448",
       "nhl_article_url": null,
       "nhl_article_date": null
     },
@@ -959,6 +985,26 @@
       "nhl_article_date": null
     },
     {
+      "team": "FLA",
+      "team_name": "Florida Panthers",
+      "player_id": 8479981,
+      "player_name": "Jonah Gadjovich",
+      "position": "LW",
+      "aav_usd": 905000,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Neck",
+      "injury_detail": "Surgery",
+      "injury_side": "Not Specified",
+      "estimated_return_date": "2027-01-24",
+      "updated_at_utc": "2026-11-19T16:20Z",
+      "short_comment": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports.",
+      "long_comment": "It's a step in the right direction for Gadjovich, who hasn't played since Oct. 25, 2025, against the Golden Knights, missing over a year of action. Given his extended layoff, the winger's return to practice doesn't mean he will be returning soon. Still, Gadjovich should slot into a bottom-six role for the club once given the all-clear.",
+      "source_url": "https://www.nhl.com/panthers/news/gadjovich-joins-panthers-for-practice-in-no-contact-jersey",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/4233890",
+      "nhl_article_url": "https://www.nhl.com/panthers/news/gadjovich-joins-panthers-for-practice-in-no-contact-jersey",
+      "nhl_article_date": "2026-11-19"
+    },
+    {
       "team": "LAK",
       "team_name": "Los Angeles Kings",
       "player_id": 8477942,
@@ -1121,6 +1167,26 @@
     {
       "team": "NYI",
       "team_name": "New York Islanders",
+      "player_id": 8481014,
+      "player_name": "Alexander Romanov",
+      "position": "D",
+      "aav_usd": 6250000,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Knee",
+      "injury_detail": "Surgery",
+      "injury_side": "Right",
+      "estimated_return_date": "2027-04-08",
+      "updated_at_utc": "2026-10-19T13:56Z",
+      "short_comment": "ir",
+      "long_comment": "ir",
+      "source_url": "https://www.nhl.com/news/alexander-romanov-to-miss-rest-of-2026-2027-season",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/4587854",
+      "nhl_article_url": "https://www.nhl.com/news/alexander-romanov-to-miss-rest-of-2026-2027-season",
+      "nhl_article_date": "2026-10-07"
+    },
+    {
+      "team": "NYI",
+      "team_name": "New York Islanders",
       "player_id": 8477407,
       "player_name": "Anthony Duclair",
       "position": "LW",
@@ -1279,6 +1345,66 @@
       "nhl_article_date": null
     },
     {
+      "team": "NYR",
+      "team_name": "New York Rangers",
+      "player_id": 8478048,
+      "player_name": "Igor Shesterkin",
+      "position": "G",
+      "aav_usd": 11559375,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Knee",
+      "injury_detail": "Surgery",
+      "injury_side": "Right",
+      "estimated_return_date": "2027-09-15",
+      "updated_at_utc": "2026-10-11T21:06Z",
+      "short_comment": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday.",
+      "long_comment": "Shesterkin was hurt during Friday's game against the Capitals when his right leg got jammed into the post while returning to the crease on a scrambled play, and the Rangers ruled him out for the season a day later. He was placed on injured reserve Sunday, and the team has now provided some clarification on the exact nature of his injury. Dylan Garand is slated to serve as the Rangers' No. 1 option in the crease until Joonas Korpisalo (lower body) is back in action.",
+      "source_url": "https://www.nhl.com/news/new-york-rangers-ready-to-win-without-goalie-igor-shesterkin",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/3151297",
+      "nhl_article_url": "https://www.nhl.com/news/new-york-rangers-ready-to-win-without-goalie-igor-shesterkin",
+      "nhl_article_date": "2026-10-11"
+    },
+    {
+      "team": "NYR",
+      "team_name": "New York Rangers",
+      "player_id": 8480813,
+      "player_name": "Joe Veleno",
+      "position": "C",
+      "aav_usd": 1200000,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Lower Body",
+      "injury_detail": "",
+      "injury_side": "Right",
+      "estimated_return_date": "2026-12-27",
+      "updated_at_utc": "2026-11-20T16:23Z",
+      "short_comment": "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports.",
+      "long_comment": "Although Veleno didn't participate in practice Friday, it was encouraging to see him on the ice ahead of the session. The 26-year-old has been on long-term injured reserve since early October, and he was initially expected to miss approximately three months, so it wouldn't be surprising to see the Rangers bring him along slowly as he continues his recovery process.",
+      "source_url": "https://www.espn.com/nhl/player/_/id/4352804",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/4352804",
+      "nhl_article_url": null,
+      "nhl_article_date": null
+    },
+    {
+      "team": "NYR",
+      "team_name": "New York Rangers",
+      "player_id": 8477416,
+      "player_name": "Oliver Bjorkstrand",
+      "position": "RW",
+      "aav_usd": 4500000,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Upper Body",
+      "injury_detail": "Not Specified",
+      "injury_side": "Not Specified",
+      "estimated_return_date": "2027-01-30",
+      "updated_at_utc": "2026-11-21T16:33Z",
+      "short_comment": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday.",
+      "long_comment": "Bjorkstrand landed on injured reserve Friday due to his upper-body injury, which has been revealed to keep him sidelined for the foreseeable future. Prior to going down, the 31-year-old winger compiled seven goals, 11 points, a plus-2 rating, 30 shots on net and 14 hits over 22 appearances. His current timetable for return should get him back in the mix around late January or early February. In the meantime, Matt Rempe will likely see more consistent playing time moving forward.",
+      "source_url": "https://www.espn.com/nhl/player/_/id/3042095",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/3042095",
+      "nhl_article_url": null,
+      "nhl_article_date": null
+    },
+    {
       "team": "OTT",
       "team_name": "Ottawa Senators",
       "player_id": 8477998,
@@ -1355,6 +1481,26 @@
       "long_comment": "Vladar has already been placed on injured reserve, but he will now be out at least through the Christmas break. In 15 games this year, the 29-year-old netminder has posted a 5-6-4 record, 3.19 GAA and .877 save percentage. With Vladar on the shelf, Joseph Woll figures to see the bulk of the workload moving forward with Aleksei Kolosov serving as the No. 2 option.",
       "source_url": "https://www.espn.com/nhl/player/_/id/3942459",
       "espn_player_url": "https://www.espn.com/nhl/player/_/id/3942459",
+      "nhl_article_url": null,
+      "nhl_article_date": null
+    },
+    {
+      "team": "PHI",
+      "team_name": "Philadelphia Flyers",
+      "player_id": 8483733,
+      "player_name": "Nikita Grebenkin",
+      "position": "RW",
+      "aav_usd": 1100000,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Back",
+      "injury_detail": "",
+      "injury_side": "",
+      "estimated_return_date": "2027-02-13",
+      "updated_at_utc": "2026-10-10T16:58Z",
+      "short_comment": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
+      "long_comment": "Grebenkin's upper-body injury has been revealed to be an issue with his back, which he has successfully had repaired. The 23-year-old winger is expected to miss the majority of the 2026-27 campaign, but his current timeline for return, barring any setbacks, projects him back sometime after the All-Star break in mid-February. When he does return, Grebenkin will look to build off a positive rookie campaign, where he compiled four goals, 14 points, 32 shots on net, 86 hits and 17 blocked shots across 55 regular-season outings in 2025-26.",
+      "source_url": "https://www.espn.com/nhl/player/_/id/5188490",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/5188490",
       "nhl_article_url": null,
       "nhl_article_date": null
     },
@@ -1481,6 +1627,26 @@
     {
       "team": "PIT",
       "team_name": "Pittsburgh Penguins",
+      "player_id": 8477435,
+      "player_name": "Ryan Graves",
+      "position": "D",
+      "aav_usd": 4500000,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Knee",
+      "injury_detail": "",
+      "injury_side": "",
+      "estimated_return_date": "2027-01-31",
+      "updated_at_utc": "2026-09-27T15:21Z",
+      "short_comment": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday.",
+      "long_comment": "Graves will miss the beginning of the 2026-27 campaign, and it's unclear when he will be ready to return. He contributed one goal, 21 shots on net, 38 blocked shots and 23 hits in 22 regular-season appearances for Pittsburgh in 2025-26.",
+      "source_url": "https://www.espn.com/nhl/player/_/id/3042122",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/3042122",
+      "nhl_article_url": null,
+      "nhl_article_date": null
+    },
+    {
+      "team": "PIT",
+      "team_name": "Pittsburgh Penguins",
       "player_id": 8477845,
       "player_name": "Trevor van Riemsdyk",
       "position": "D",
@@ -1590,9 +1756,9 @@
       "injury_detail": "",
       "injury_side": "",
       "estimated_return_date": "2026-12-26",
-      "updated_at_utc": "2026-12-23T12:24Z",
-      "short_comment": "day-to-day",
-      "long_comment": "day-to-day",
+      "updated_at_utc": "2026-12-23T23:18Z",
+      "short_comment": "Stenberg (lower body) is not expected to miss much more time, Sheng Peng of San Jose Hockey Now reports Wednesday.",
+      "long_comment": "Stenberg was a late scratch Tuesday, but after further evaluation, it's not expected to be a lasting issue. Peng reports Stenberg could be back as soon as Saturday versus the Golden Knights. Once cleared to play, he should be back in a top-line role.",
       "source_url": "https://www.espn.com/nhl/player/_/id/5361709",
       "espn_player_url": "https://www.espn.com/nhl/player/_/id/5361709",
       "nhl_article_url": null,
@@ -1695,6 +1861,26 @@
       "long_comment": "Dube suffered a neck injury early in the regular season and was initially expected to miss approximately eight weeks. He's now past that return timetable and isn't yet particularly close to returning to game action. A better idea of when Dube could be in the mix to suit up for games could come into focus once he's cleared for on-ice activities.",
       "source_url": "https://www.espn.com/nhl/player/_/id/4063268",
       "espn_player_url": "https://www.espn.com/nhl/player/_/id/4063268",
+      "nhl_article_url": null,
+      "nhl_article_date": null
+    },
+    {
+      "team": "STL",
+      "team_name": "St. Louis Blues",
+      "player_id": 8476792,
+      "player_name": "Torey Krug",
+      "position": "D",
+      "aav_usd": 6500000,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Ankle",
+      "injury_detail": "",
+      "injury_side": "Left",
+      "estimated_return_date": "2027-07-01",
+      "updated_at_utc": "2026-10-13T01:42Z",
+      "short_comment": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia.",
+      "long_comment": "Krug's move to long-term injured reserve was partially a financial decision, as it allows the Blues to exceed the salary cap by $4 million. The 35-year-old blueliner hasn't played since the 2023-24 campaign, but he hasn't officially ruled out a return. Regardless of when he decides to hang up his skates, the 13-year NHL veteran will be remembered as an excellent two-way player, as he currently sits at 483 points, 621 hits and 832 blocked shots across 778 regular-season outings.",
+      "source_url": "https://www.espn.com/nhl/player/_/id/2952729",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/2952729",
       "nhl_article_url": null,
       "nhl_article_date": null
     },
@@ -1861,6 +2047,46 @@
     {
       "team": "TOR",
       "team_name": "Toronto Maple Leafs",
+      "player_id": 8477503,
+      "player_name": "Max Domi",
+      "position": "C",
+      "aav_usd": 3750000,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Back",
+      "injury_detail": "Surgery",
+      "injury_side": "",
+      "estimated_return_date": "2027-09-15",
+      "updated_at_utc": "2026-09-30T18:51Z",
+      "short_comment": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia.",
+      "long_comment": "There's no timetable for Domi's return after he had complications while undergoing surgery over the summer. The 31-year-old had 12 goals, 36 points and 95 PIM in 80 regular-season appearances with Toronto in 2025-26. Domi will likely serve in a middle-six capacity once he's ready to return.",
+      "source_url": "https://www.espn.com/nhl/player/_/id/3042014",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/3042014",
+      "nhl_article_url": null,
+      "nhl_article_date": null
+    },
+    {
+      "team": "TOR",
+      "team_name": "Toronto Maple Leafs",
+      "player_id": 8477425,
+      "player_name": "Miles Wood",
+      "position": "LW",
+      "aav_usd": 2500000,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Undisclosed",
+      "injury_detail": "",
+      "injury_side": "",
+      "estimated_return_date": "2027-01-30",
+      "updated_at_utc": "2026-10-29T00:11Z",
+      "short_comment": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports.",
+      "long_comment": "This move was necessary to create cap space for the activation of Dakota Joshua (abdomen) from LTIR. Wood has had no established timeline for a return, but he will be required to miss at least three more games.",
+      "source_url": "https://www.espn.com/nhl/player/_/id/3042110",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/3042110",
+      "nhl_article_url": null,
+      "nhl_article_date": null
+    },
+    {
+      "team": "TOR",
+      "team_name": "Toronto Maple Leafs",
       "player_id": 8482174,
       "player_name": "William Villeneuve",
       "position": "D",
@@ -1995,6 +2221,26 @@
       "long_comment": "ir-nr",
       "source_url": "https://www.espn.com/nhl/player/_/id/3069342",
       "espn_player_url": "https://www.espn.com/nhl/player/_/id/3069342",
+      "nhl_article_url": null,
+      "nhl_article_date": null
+    },
+    {
+      "team": "VAN",
+      "team_name": "Vancouver Canucks",
+      "player_id": 8477967,
+      "player_name": "Thatcher Demko",
+      "position": "G",
+      "aav_usd": 8500000,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Hip",
+      "injury_detail": "Surgery",
+      "injury_side": "",
+      "estimated_return_date": "2026-12-26",
+      "updated_at_utc": "2026-09-28T17:58Z",
+      "short_comment": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports.",
+      "long_comment": "Demko missed the second half of the 2025-26 season after undergoing hip surgery in January, and he was officially placed on injured reserve last week. He doesn't yet have a clear timetable for when he'll be back in action, but Sedin said that Demko is \"taking steps every day\" in his recovery process. While Demko is sidelined, Kevin Lankinen and Leevi Merilainen should compete for starts in the Canucks' crease.",
+      "source_url": "https://www.espn.com/nhl/player/_/id/3096217",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/3096217",
       "nhl_article_url": null,
       "nhl_article_date": null
     },
@@ -2155,6 +2401,26 @@
       "long_comment": "DeMelo has been sidelined since mid-November due to his lower-body injury, and while it's encouraging to see him back on the ice nearly a month later, it's not yet clear when he'll be able to return to game action. The 33-year-old made 20 appearances prior to his absence, recording a goal, seven assists, 27 hits, 24 PIM and 23 blocked shots while averaging 19:22 of ice time.",
       "source_url": "https://www.espn.com/nhl/player/_/id/2590861",
       "espn_player_url": "https://www.espn.com/nhl/player/_/id/2590861",
+      "nhl_article_url": null,
+      "nhl_article_date": null
+    },
+    {
+      "team": "WPG",
+      "team_name": "Winnipeg Jets",
+      "player_id": 8475760,
+      "player_name": "Nick Bjugstad",
+      "position": "C",
+      "aav_usd": 1750000,
+      "injury_status": "Injured Reserve",
+      "injury_type": "Pectoral",
+      "injury_detail": "Surgery",
+      "injury_side": "Left",
+      "estimated_return_date": "2027-03-11",
+      "updated_at_utc": "2026-10-23T16:48Z",
+      "short_comment": "Bjugstad (pectoral), Dawson Mercer, Nico Daws, Alexander Command and a pair of draft picks were traded to the Jets from the Devils on Friday in exchange for Connor Hellebuyck.",
+      "long_comment": "Bjugstad underwent surgery to repair a torn left pectoral muscle in September, and he was transferred to long-term injured reserve in early October. The 34-year-old isn't expected to be in the mix to return to game action until at least January, but he'll likely have the chance to compete for a bottom-six role once he's cleared to suit up.",
+      "source_url": "https://www.espn.com/nhl/player/_/id/5828",
+      "espn_player_url": "https://www.espn.com/nhl/player/_/id/5828",
       "nhl_article_url": null,
       "nhl_article_date": null
     },
