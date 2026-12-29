@@ -1,6 +1,6 @@
 {
   "source": "NHLPA Official Compensation by Team (https://www.nhlpa.com/compensation-by-team)",
-  "generated_at_utc": "2026-12-20T15:56:03Z",
+  "generated_at_utc": "2026-12-29T18:28:47Z",
   "seasons": {
     "2010-11": 1465,
     "2011-12": 1520,
@@ -18,7 +18,7 @@
     "2023-24": 1553,
     "2024-25": 1537,
     "2025-26": 1488,
-    "2026-27": 1423
+    "2026-27": 1424
   },
   "total_unique_players": 4706,
   "players": {
@@ -189656,9 +189656,9 @@
       "name": "Cal Petersen",
       "position": "G",
       "slug": "cal-petersen",
-      "current_team_tricode": null,
-      "current_team_slug": null,
-      "nhlpa_compensation_url": null,
+      "current_team_tricode": "DAL",
+      "current_team_slug": "dallas-stars",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/dallas-stars",
       "nhlpa_player_url": "https://www.nhlpa.com/player/4522/cal-petersen",
       "yearly_compensation": {
         "2017-18": {
@@ -189732,8 +189732,28 @@
           "base_salary_usd": 775000,
           "signing_bonus_usd": 0,
           "minor_league_salary_usd": 0
+        },
+        "2026-27": {
+          "team": "DAL",
+          "aav_usd": 850000,
+          "total_salary_usd": 850000,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 0,
+          "minor_league_salary_usd": 300000
         }
-      }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "DAL",
+        "aav_usd": 850000,
+        "total_salary_usd": 850000,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 0,
+        "minor_league_salary_usd": 300000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 850000
     },
     "8479348": {
       "nhl_id": 8479348,
