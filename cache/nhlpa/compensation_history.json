@@ -1,6 +1,6 @@
 {
   "source": "NHLPA Official Compensation by Team (https://www.nhlpa.com/compensation-by-team)",
-  "generated_at_utc": "2026-12-29T18:28:47Z",
+  "generated_at_utc": "2026-12-31T18:21:57Z",
   "seasons": {
     "2010-11": 1465,
     "2011-12": 1520,
@@ -18,9 +18,9 @@
     "2023-24": 1553,
     "2024-25": 1537,
     "2025-26": 1488,
-    "2026-27": 1424
+    "2026-27": 1425
   },
-  "total_unique_players": 4706,
+  "total_unique_players": 4707,
   "players": {
     "8474034": {
       "nhl_id": 8474034,
@@ -284135,6 +284135,39 @@
       },
       "observed_contract_years": 1,
       "observed_mean_salary_usd": 952500
+    },
+    "8486033": {
+      "nhl_id": 8486033,
+      "nhlpa_player_id": 17407,
+      "name": "Maddox Dagenais",
+      "position": "C",
+      "slug": "maddox-dagenais",
+      "current_team_tricode": "STL",
+      "current_team_slug": "st-louis-blues",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/st-louis-blues",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/17407/maddox-dagenais",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "STL",
+          "aav_usd": 1075000,
+          "total_salary_usd": 1025000,
+          "base_salary_usd": 922500,
+          "signing_bonus_usd": 102500,
+          "minor_league_salary_usd": 87500
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "STL",
+        "aav_usd": 1075000,
+        "total_salary_usd": 1025000,
+        "base_salary_usd": 922500,
+        "signing_bonus_usd": 102500,
+        "minor_league_salary_usd": 87500,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 1025000
     }
   }
 }
