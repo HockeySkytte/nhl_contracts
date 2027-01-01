@@ -1,6 +1,6 @@
 {
   "source": "NHLPA Official Compensation by Team (https://www.nhlpa.com/compensation-by-team)",
-  "generated_at_utc": "2026-12-31T18:21:57Z",
+  "generated_at_utc": "2027-01-01T18:41:42Z",
   "seasons": {
     "2010-11": 1465,
     "2011-12": 1520,
@@ -18,9 +18,9 @@
     "2023-24": 1553,
     "2024-25": 1537,
     "2025-26": 1488,
-    "2026-27": 1425
+    "2026-27": 1426
   },
-  "total_unique_players": 4707,
+  "total_unique_players": 4708,
   "players": {
     "8474034": {
       "nhl_id": 8474034,
@@ -284168,6 +284168,39 @@
       },
       "observed_contract_years": 1,
       "observed_mean_salary_usd": 1025000
+    },
+    "8485442": {
+      "nhl_id": 8485442,
+      "nhlpa_player_id": 17317,
+      "name": "Kurban Limatov",
+      "position": "D",
+      "slug": "kurban-limatov",
+      "current_team_tricode": "CAR",
+      "current_team_slug": "carolina-hurricanes",
+      "nhlpa_compensation_url": "https://www.nhlpa.com/compensation/carolina-hurricanes",
+      "nhlpa_player_url": "https://www.nhlpa.com/player/17317/kurban-limatov",
+      "yearly_compensation": {
+        "2026-27": {
+          "team": "CAR",
+          "aav_usd": 991250,
+          "total_salary_usd": 927250,
+          "base_salary_usd": 850000,
+          "signing_bonus_usd": 77250,
+          "minor_league_salary_usd": 66000
+        }
+      },
+      "inferred_contract_start_season": "2026-27",
+      "current_2026_27": {
+        "team": "CAR",
+        "aav_usd": 991250,
+        "total_salary_usd": 927250,
+        "base_salary_usd": 850000,
+        "signing_bonus_usd": 77250,
+        "minor_league_salary_usd": 66000,
+        "two_way": true
+      },
+      "observed_contract_years": 1,
+      "observed_mean_salary_usd": 927250
     }
   }
 }
